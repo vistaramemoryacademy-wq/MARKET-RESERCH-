@@ -70,7 +70,7 @@ section{padding-block:64px;position:relative}
 /* hero */
 .hero{padding-block:34px 56px;overflow:hidden}
 .hero-head{text-align:center;max-width:980px;margin:0 auto 30px}
-.opb{display:inline-flex;flex-direction:column;align-items:center;gap:4px;max-width:100%;margin:0 auto 20px;padding:12px 28px 13px;border:2px solid rgba(255,194,74,.7);border-radius:26px;background:rgba(255,194,74,.08);box-shadow:0 0 40px -12px rgba(255,194,74,.7);font-weight:800;line-height:1.3;text-align:center}
+.opb{display:inline-flex;flex-direction:column;align-items:center;gap:4px;max-width:100%;margin:0 auto 20px;padding:12px 28px 13px;border:2px solid rgba(80,200,120,.8);border-radius:26px;background:rgba(80,200,120,.08);box-shadow:0 0 40px -12px rgba(80,200,120,.7);font-weight:800;line-height:1.3;text-align:center}
 .opb .l1{color:#fff;letter-spacing:.06em;font-size:clamp(14px,3.8vw,24px)}
 .opb .l2{background:linear-gradient(90deg,#ffd27a,#ff9d2e);-webkit-background-clip:text;background-clip:text;color:transparent;letter-spacing:.14em;font-size:clamp(10px,2.6vw,14px)}
 .hero-head h1{color:#fff;font-size:clamp(1.55rem,4.3vw,2.7rem);margin:6px auto 14px}
@@ -226,6 +226,15 @@ footer .disc{max-width:760px;margin:14px auto 0;color:#9a93bd}
   .tiles{grid-template-columns:1fr 1fr}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.gbtn::after,.btn::after,.topbar .dot{animation:none}.scard,.aud{transition:none}}
+
+.pains{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;max-width:900px;margin:28px auto 0}
+.pains span{background:#fff;border:1px solid var(--line);border-radius:30px;padding:8px 16px;font-weight:600;font-size:.92rem;color:var(--ink);box-shadow:var(--shadow-sm)}
+.fitbox{background:var(--surface2);border:1px dashed var(--line);border-radius:12px;padding:12px 14px;font-size:.85rem;line-height:1.6;color:var(--ink);margin-bottom:14px}
+.note-box{font-size:.85rem;font-weight:600;line-height:1.5;border-radius:10px;padding:10px 12px;margin:-4px 0 12px}
+.note-box.soft{background:#fff7e0;color:#7a5200}.note-box.stop{background:var(--red-soft);color:#9b1c20}
+.pledge{display:flex;gap:10px;align-items:flex-start;background:#f3efff;border:1.5px solid #c9bcff;border-radius:12px;padding:12px 14px;margin:6px 0 14px;font-size:.9rem;font-weight:700;line-height:1.5;cursor:pointer;color:var(--ink)}
+.pledge input{margin-top:4px;width:20px;height:20px;flex:0 0 20px;accent-color:var(--violet)}
+.aud-grid .aud{flex-basis:calc((100% - 32px)/3)}
 </style>
 </head>
 <body>
@@ -235,7 +244,7 @@ footer .disc{max-width:760px;margin:14px auto 0;color:#9a93bd}
   <a href="#register" class="btn" data-open><span class="livetag sm">● LIVE</span>FREE Register →</a>
 </div>
 
-<div class="topbar"><span class="dot">●</span> FREE LIVE Webinar &nbsp;•&nbsp; <b class="js-date">[తేదీ]</b> &nbsp;•&nbsp; <span class="js-time">[టైమ్]</span> &nbsp;•&nbsp; 90 నిమిషాలు &nbsp;•&nbsp; <span class="js-platform">Zoom</span> · Telugu</div>
+<div class="topbar"><span class="dot">●</span> 🔥 <b class="js-seats">Limited Seats</b> &nbsp;•&nbsp; FREE Live Masterclass &nbsp;•&nbsp; <b class="js-date">[తేదీ]</b> &nbsp;•&nbsp; <span class="js-time">[టైమ్]</span> &nbsp;•&nbsp; <span class="js-platform">Zoom</span> · Telugu</div>
 
 <!-- HERO -->
 <header class="hero dark">
@@ -243,115 +252,56 @@ footer .disc{max-width:760px;margin:14px auto 0;color:#9a93bd}
     <div class="hero-head">
       <div class="opb"><span class="l1">UNLOCK YOUR CHILD'S BRAIN POTENTIAL</span><span class="l2">EXCLUSIVE MASTERCLASS FOR TELUGU PARENTS</span></div>
       <h1>మీ పిల్లలు చదివింది మర్చిపోతున్నారా? <span class="gold">Memory Champion లా నేర్చుకునే 3 Secrets</span> తెలుసుకోండి.</h1>
-      <p class="sub">ఈ 90 నిమిషాల Free Webinar లో — <b>ఇంట్లో Learning Environment, రోజువారీ Habits, Academic + Memory Techniques</b> — Mobile, Junk Food, Concentration సమస్యలకు <b>Simple Telugu లో</b> Practical Solutions చూపిస్తాను.</p>
-      <div class="skill-pills"><span>✅ Tuitions మార్చాల్సిన అవసరం లేదు</span><span>✅ ఇంట్లోనే మొదలుపెట్టవచ్చు</span><span>✅ Technical Knowledge అవసరం లేదు</span></div>
+      <p class="sub">ఈ Masterclass కి <b>Seats పరిమితం</b>. 90 నిమిషాలు Live లో — <b>ఇంట్లో Learning Environment, రోజువారీ Habits, Academic + Memory Techniques</b>. Mobile, Junk Food, Concentration సమస్యలకు <b>Simple Telugu లో</b> Practical Solutions చూపిస్తాను.</p>
+      <div class="skill-pills"><span style="background:#ffc24a;color:#1a1140;border-color:#ffc24a">🛠️ 100% Practical · Live Demo</span><span>✅ Tuitions మార్చాల్సిన అవసరం లేదు</span><span>✅ Technical Knowledge అవసరం లేదు</span></div>
     </div>
     <div class="hero-grid">
-      <div class="herophoto"><img src="host-cutout.png" width="535" height="813" fetchpriority="high" alt="Webinar host in a maroon blazer"></div>
+      <div class="herophoto"><img src="host-cutout.png" width="535" height="813" fetchpriority="high" alt="Masterclass host in a maroon blazer"></div>
       <div class="card rc">
-        <div class="join">FREE 90-నిమిషాల LIVE Webinar: మీ పిల్లల Memory, Focus, Confidence కోసం 3 Secrets</div>
-        <div class="cdrow" id="cd" hidden><div class="cdl">Webinar మొదలవడానికి</div><div class="cdn"><div><b id="cd-d">00</b><small>రోజులు</small></div><div><b id="cd-h">00</b><small>గంటలు</small></div><div><b id="cd-m">00</b><small>నిమిషాలు</small></div><div><b id="cd-s">00</b><small>సెకన్లు</small></div></div></div>
+        <div class="join">FREE 90-నిమిషాల LIVE Masterclass: మీ పిల్లల Brain Potential ని Unlock చేసే 3 Secrets</div>
+        <div class="cdrow" id="cd" hidden><div class="cdl">Masterclass మొదలవడానికి</div><div class="cdn"><div><b id="cd-d">00</b><small>రోజులు</small></div><div><b id="cd-h">00</b><small>గంటలు</small></div><div><b id="cd-m">00</b><small>నిమిషాలు</small></div><div><b id="cd-s">00</b><small>సెకన్లు</small></div></div></div>
         <div class="tiles">
           <div class="tile"><span class="ti"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M16 3v4M8 3v4M3 10h18"/></svg></span><div><small>Date</small><b class="js-date">[తేదీ]</b></div></div>
           <div class="tile"><span class="ti"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><div><small>Time</small><b class="js-time">[టైమ్]</b></div></div>
           <div class="tile"><span class="ti"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></svg></span><div><small>Language</small><b>Telugu</b></div></div>
-          <div class="tile"><span class="ti"><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><rect x="2" y="6" width="14" height="12" rx="2"/><path d="M17 10l5-3v10l-5-3z"/></svg></span><div><small>Live</small><b>On <span class="js-platform">Zoom</span></b></div></div>
+          <div class="tile"><span class="ti"><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><rect x="2" y="6" width="14" height="12" rx="2"/><path d="M17 10l5-3v10l-5-3z"/></svg></span><div><small>Seats</small><b class="js-seats">Limited Seats</b></div></div>
         </div>
-        <a href="#register" class="gbtn" data-open><span class="livetag">● ATTEND LIVE</span><b>YES! నా Free Seat Book చేయండి →</b><small>పూర్తిగా FREE · ఒక్క రూపాయి కూడా లేదు</small></a>
-        <p class="incl">Includes <mark>90-min LIVE Webinar</mark> + <mark>3 Free Gifts</mark></p>
+        <a href="#register" class="gbtn" data-open><span class="livetag">● LIMITED SEATS</span><b>YES! నా Seat Hold చేయండి →</b><small>పూర్తిగా FREE · ఒక్క రూపాయి కూడా లేదు</small></a>
+        <p class="incl">Includes <mark>90-min LIVE Masterclass</mark> + <mark>Live Memory Demo</mark> + <mark>Q&amp;A</mark></p>
       </div>
-    </div>
-    <div class="h2benefits">
-      <p class="quote">పిల్లల Memory ఒక Skill — Train చేస్తే పెరుగుతుంది.</p>
-      <p class="h2t">ఈ FREE Webinar లో నేర్చుకోండి:</p>
-      <ul class="h2list">
-        <li>✅ ఇంట్లో Focus పెంచే <b>Learning Environment</b> ఎలా Set చేయాలి</li>
-        <li>✅ Mobile, Junk Food నుండి దూరం చేసే <b>Daily Habits</b></li>
-        <li>✅ Ratta కాకుండా <b>వేగంగా గుర్తుపెట్టుకునే Memory Techniques</b></li>
-        <li>✅ Confidence, Recognition, Memory Champion దిశగా <b>మొదటి అడుగులు</b></li>
-      </ul>
     </div>
     <p class="hero-disc">Memory Champion అనేది ఒక లక్ష్యం, Guarantee కాదు. Results ప్రతి పిల్ల Practice, Effort, Time మీద ఆధారపడతాయి.</p>
   </div>
 </header>
 
-<!-- PAIN -->
+<!-- REAL TALK -->
 <section>
   <div class="wrap">
     <div class="sec-head"><span class="eyebrow">😓 Real Talk</span><h2>మీ పిల్లలు కష్టపడి చదువుతారు. <span class="gold">అయినా పరీక్షలో గుర్తురావట్లేదా?</span></h2></div>
     <div class="verdict"><p>Problem మీ పిల్ల తెలివితేటలు కాదు. వాళ్ళ కష్టం కూడా కాదు.</p>Problem <span class="u-gold">నేర్చుకునే పద్ధతి, ఇంటి వాతావరణం, రోజువారీ అలవాట్లు</span>. Memory ఒక Skill — సరైన Technique తో Train చేయవచ్చు.</div>
+    <div class="pains">
+      <span>చదివింది మర్చిపోవడం</span><span>Concentration లేకపోవడం</span><span>నెమ్మదిగా గుర్తుపెట్టుకోవడం</span><span>Confidence లేకపోవడం</span><span>Mobile Addiction</span><span>Junk Food అలవాటు</span>
+    </div>
   </div>
 </section>
 
-<!-- CHALLENGES -->
+<!-- LOCKED SURPRISES -->
 <section class="dark">
   <div class="wrap">
-    <div class="sec-head"><span class="eyebrow">😟 Be Honest</span><h2>Do These <span class="gold">Sound Familiar?</span></h2><p>మీ ఇంట్లో జరుగుతున్నవాటిని Tick చేయండి 👇</p></div>
-    <ul class="chal" id="chal"></ul>
-    <div class="notalone">
-      <p class="cnt" id="chal-count" hidden></p>
-      <p class="lead1">If you ticked even one of the boxes,</p>
-      <p class="big">YOU'RE NOT ALONE.</p>
-      <p class="lead2">ఈ Webinar సరిగ్గా <b>ఈ Challenges ని Fix చేయడానికే</b> Design చేశాం.</p>
-      <div class="cta-wrap" style="margin-top:16px"><a href="#register" class="gbtn" data-open><span class="livetag">● ATTEND LIVE</span><b>నా Free Seat Book చేయండి →</b><small>పూర్తిగా FREE · 90 నిమిషాలు · Live</small></a></div>
+    <div class="sec-head"><span class="eyebrow">🔒 Locked Surprises</span><h2>ఈ 90 నిమిషాల్లో మీరు <span class="gold">ఏం చూడబోతున్నారు?</span></h2><p style="color:#ece6ff">అన్నీ ఇప్పుడే చెప్పను 😉 ఈ 3 మాత్రం Live లో మాత్రమే.</p></div>
+    <div class="aud-grid">
+      <div class="aud"><div class="aud-ic">🔒</div><h3>ఇంట్లో ఒక్క చిన్న మార్పు</h3><p>మీ ఇంట్లో మీరు ఈ రోజే చేయగలిగే ఒక చిన్న మార్పు, పిల్లల Focus కి సహాయం చేస్తుంది. అదేంటో Live లో.</p></div>
+      <div class="aud"><div class="aud-ic">🔒</div><h3>ఒక్క Daily Habit</h3><p>Mobile గొడవ లేకుండా, పిల్లలే ఇష్టపడి మొదలుపెట్టే ఒక అలవాటు. ఎలాగో Live లో చూపిస్తాను.</p></div>
+      <div class="aud"><div class="aud-ic">🔒</div><h3>Live Memory Demo</h3><p>Ratta లేకుండా గుర్తుపెట్టుకునే Technique ని మీ కళ్ళ ముందే Live లో Demo చేస్తాను.</p></div>
     </div>
+    <div class="cta-wrap"><a href="#register" class="gbtn" data-open><span class="livetag">● LIMITED SEATS</span><b>నా Seat Hold చేయండి: FREE →</b></a></div>
   </div>
 </section>
 
-<!-- BENEFITS -->
-<section class="alt">
-  <div class="wrap">
-    <div class="sec-head"><span class="eyebrow">🎯 What You Get</span><h2>ఈ Webinar మీకు <span class="gold">ఏమి అందిస్తుంది?</span></h2><p>మీ పిల్లల భవిష్యత్తు కోసం ఒక Clear, Practical Path.</p></div>
-    <div class="bens">
-      <div class="ben"><div class="bi">🧠</div><h3>మెరుగైన Memory</h3><p>చదివింది గుర్తుపెట్టుకునే Techniques.</p></div>
-      <div class="ben"><div class="bi">⚡</div><h3>వేగంగా Learning</h3><p>తక్కువ Time లో ఎక్కువ నేర్చుకునే పద్ధతి.</p></div>
-      <div class="ben"><div class="bi">💪</div><h3>Confidence</h3><p>Class లో, Stage మీద చెప్పగలిగే ధైర్యం.</p></div>
-      <div class="ben"><div class="bi">🏆</div><h3>Recognition &amp; Achievement</h3><p>Teachers, Family ముందు గుర్తింపు తెచ్చుకునే అవకాశం.</p></div>
-      <div class="ben"><div class="bi">📵</div><h3>Mobile &amp; Junk Food Control</h3><p>గొడవ లేకుండా అలవాట్లు మార్చే Simple Steps.</p></div>
-    </div>
-  </div>
-</section>
-
-<!-- WHY DIFFERENT -->
+<!-- AGENDA -->
 <section>
   <div class="wrap">
-    <div class="sec-head"><span class="eyebrow">🧩 Why This Webinar Is Different</span><h2>🔥 ఈ Webinar <span class="gold">ఎందుకు Different?</span></h2></div>
-    <ul class="whybox">
-      <li class="x"><span>✕</span>Theory కాదు. Motivation Speech కాదు.</li>
-      <li class="ok"><span>✓</span>Telugu లో, Simple గా — Environment + Habits + Memory మూడూ కలిపి</li>
-      <li class="ok"><span>✓</span>ఈ రోజే ఇంట్లో Parents వాడగలిగే Practical Steps</li>
-      <li class="ok"><span>✓</span>Live Demo తో — Memory Techniques ఎలా పనిచేస్తాయో కళ్ళారా చూడండి</li>
-      <li class="ok"><span>✓</span>"Miracle" Promises కాదు — నిజాయితీగా, Practice తో వచ్చే Improvement</li>
-    </ul>
-    <p class="whyline">మీరు Information మాత్రమే తీసుకెళ్ళరు — <b>మీ పిల్లల కోసం ఇంట్లో అమలు చేసే ఒక Plan</b> తీసుకెళ్తారు.</p>
-    <div class="ba-grid">
-      <div class="ba bad"><div class="bh">ఇప్పుడు ఇంట్లో 📉</div><ul>
-        <li><span>😟</span>చదివింది గుర్తురావట్లేదు</li>
-        <li><span>😟</span>Concentration నిలవట్లేదు</li>
-        <li><span>😟</span>Mobile, Junk Food మీద రోజూ గొడవ</li>
-        <li><span>😟</span>Tuitions పెట్టినా Improvement తక్కువ</li>
-        <li><span>😟</span>Confidence లేదు</li>
-        <li><span>😟</span>ఏం చేయాలో Clarity లేదు</li></ul></div>
-      <div class="ba good"><div class="bh">Webinar తర్వాత 📈</div><ul>
-        <li><span>🏆</span>Focus కి అనుకూలమైన ఇంటి వాతావరణం</li>
-        <li><span>🏆</span>మంచి Habits కి Simple Routine</li>
-        <li><span>🏆</span>వేగంగా గుర్తుపెట్టుకునే Techniques పరిచయం</li>
-        <li><span>🏆</span>పిల్లల్లో Confidence పెంచే మార్గం</li>
-        <li><span>🏆</span>Memory Champion దిశగా మొదటి అడుగులు</li>
-        <li><span>🏆</span>Parents కి స్పష్టమైన Plan</li></ul></div>
-    </div>
-    <div class="closers">
-      <p>💸 "రేపు చూద్దాం" అని ఇంకా Time Waste చేయకండి.</p>
-      <p class="strong">🔥 ఈ Free Webinar లో Join అయ్యి — మీ పిల్లల Memory, Focus, Confidence కోసం 3 Secrets తెలుసుకోండి.</p>
-    </div>
-    <div class="cta-wrap"><a href="#register" class="gbtn" data-open><span class="livetag">● ATTEND LIVE</span><b>నా Free Seat Book చేయండి →</b></a></div>
-  </div>
-</section>
-
-<!-- 3 SECRETS -->
-<section class="alt">
-  <div class="wrap">
-    <div class="sec-head"><span class="eyebrow">What You'll Learn</span><h2>ఈ Webinar లో మీరు నేర్చుకునే <span class="gold">3 Secrets</span></h2><p>ప్రతి Secret ని ఈ రోజే ఇంట్లో మొదలుపెట్టవచ్చు.</p></div>
+    <div class="sec-head"><span class="eyebrow">🗺️ Masterclass Roadmap</span><h2>3 Secrets. <span class="gold">90 నిమిషాలు. Live.</span></h2><p>ప్రతి Secret ని ఈ రోజే ఇంట్లో మొదలుపెట్టవచ్చు. చివర్లో Live Q&amp;A.</p></div>
     <div class="grid-3">
       <div class="scard"><span class="num">1</span><div class="ic">🏡</div><span class="tag">SECRET #1</span><h3>Learning Environment</h3>
         <p class="q">Table, Light, Books అందరూ ఇస్తారు. కానీ Focus అయ్యే వాతావరణం?</p>
@@ -363,131 +313,127 @@ footer .disc{max-width:760px;margin:14px auto 0;color:#9a93bd}
         <p class="q">బట్టీ కొడితే పాఠం గుర్తుండదు. నేర్చుకునే పద్ధతి మారిస్తే?</p>
         <p>చిత్రాలు, కథలు, అనుబంధాలతో <b>వేగంగా గుర్తుపెట్టుకునే Techniques</b> — Live Demo తో.</p></div>
     </div>
-    <div class="cta-wrap"><a href="#register" class="gbtn" data-open><span class="livetag">● ATTEND LIVE</span><b>ఈ 3 Secrets నేర్చుకుంటా: FREE →</b></a></div>
+    <div class="cta-wrap"><a href="#register" class="gbtn" data-open><span class="livetag">● LIMITED SEATS</span><b>నా Seat Hold చేయండి: FREE →</b></a></div>
   </div>
 </section>
 
 <!-- WHO FOR -->
 <section class="dark">
   <div class="wrap">
-    <div class="sec-head"><span class="eyebrow">👑 Who Is This For?</span><h2>ఈ Webinar కి <span class="gold">ఎవరు Attend అవ్వచ్చు?</span></h2></div>
+    <div class="sec-head"><span class="eyebrow">👑 Who Is This For?</span><h2>ఈ Masterclass కి <span class="gold">ఎవరు Join అవ్వచ్చు?</span></h2></div>
     <div class="aud-grid">
       <div class="aud"><div class="aud-ic">📚</div><h3>Tuitions / Coaching పెట్టించే Parents</h3><p>ఖర్చు పెడుతున్నా ఆశించిన Improvement రావట్లేదని అనిపించే వాళ్ళు.</p></div>
       <div class="aud"><div class="aud-ic">♟️</div><h3>Chess, Yoga, Activities కి పంపే Parents</h3><p>పిల్లల Future మీద దృష్టి ఉన్న, Focus &amp; Discipline కోరుకునే వాళ్ళు.</p></div>
       <div class="aud"><div class="aud-ic">📵</div><h3>Mobile Addiction తో ఇబ్బంది పడే Parents</h3><p>Mobile, Junk Food మీద రోజూ గొడవ పడుతున్న వాళ్ళు.</p></div>
       <div class="aud"><div class="aud-ic">🎯</div><h3>Academic Performance పెంచాలనుకునే Parents</h3><p>మర్చిపోవడం, Concentration లేకపోవడం తగ్గించాలనుకునే వాళ్ళు.</p></div>
+      <div class="aud"><div class="aud-ic">🏆</div><h3>Confidence &amp; Recognition కోరుకునే Parents</h3><p>తమ పిల్లలు Class లో, Stage మీద వెలగాలని కోరుకునే వాళ్ళు.</p></div>
       <div class="aud"><div class="aud-ic">🚫</div><h3>ఎవరి కోసం కాదు</h3><p>"ఒక్క రోజులో Topper" లాంటి Miracle Promises కోసం వెతికే వాళ్ళ కోసం కాదు.</p></div>
     </div>
   </div>
 </section>
 
-<!-- GIFTS -->
-<section class="alt">
-  <div class="wrap">
-    <div class="sec-head"><span class="eyebrow">🎁 Free Gifts</span><h2>Live గా Join అయితే <span class="gold">ఇవి Free</span></h2></div>
-    <div class="offer">
-      <h3>Parents Starter Kit</h3>
-      <ul class="stack">
-        <li><span class="ic">🎁</span>Gift #1: Focus Zone Setup Checklist — ఇంట్లో Study Corner ని సిద్ధం చేసే Checklist</li>
-        <li><span class="ic">🎁</span>Gift #2: Daily Habit Tracker — నిద్ర, భోజనం, Screen Time ని Track చేసే Sheet</li>
-        <li><span class="ic">🎁</span>Gift #3: 7-Day Memory Starter Practice — మొదటి వారం చేయాల్సిన Simple Exercises</li>
-      </ul>
-      <div class="final"><div class="big">FREE</div></div>
-      <div class="cta-wrap" style="margin-top:22px"><a href="#register" class="gbtn" data-open><span class="livetag">● ATTEND LIVE</span><b>నా Free Seat Book చేయండి →</b></a></div>
-    </div>
-  </div>
-</section>
-
 <!-- FAQ -->
-<section>
+<section class="alt">
   <div class="wrap">
     <div class="sec-head"><span class="eyebrow">❓ FAQ</span><h2>మీకు ఉండే <span class="gold">Questions</span></h2></div>
     <div class="faq">
       <details open><summary>ఇది నిజంగా Free నా?</summary><div class="a">అవును. ఒక్క రూపాయి కూడా లేదు. Card / UPI details అడగము.</div></details>
-      <details><summary>ఎవరు Attend అవ్వాలి? పిల్లలు రావాలా?</summary><div class="a">ఇది Parents కోసం. <span class="ph">[USER TO CONFIRM: పిల్లల వయసు / తరగతి పరిధి, పిల్లలు కూర్చోవచ్చా]</span></div></details>
-      <details><summary>నా పిల్ల Memory Champion అవుతారా?</summary><div class="a">ఎవరూ Guarantee ఇవ్వలేరు. Memory ఒక Skill, Practice తో పెరుగుతుంది. ఈ Webinar లో ఆ దిశగా సరైన మొదటి పద్ధతులు చూపిస్తాను.</div></details>
+      <details><summary>ఎందుకు Seats పరిమితం?</summary><div class="a"><span class="ph">[USER TO CONFIRM: Seat limit ఉంటే నిజమైన కారణం, ఉదా. Zoom capacity / Live Q&amp;A. లేకపోతే ఈ ప్రశ్న తీసేయండి.]</span></div></details>
+      <details><summary>ఎప్పుడు, ఎక్కడ జరుగుతుంది?</summary><div class="a"><b class="js-date">[తేదీ]</b>, <span class="js-time">[టైమ్]</span>, <span class="js-platform">Zoom</span> లో Live, Telugu లో. Register అయిన తర్వాత Joining link WhatsApp లో వస్తుంది.</div></details>
+      <details><summary>పిల్లలు రావాలా? ఏ తరగతి పిల్లల Parents కి?</summary><div class="a">ఇది Parents కోసం. <span class="ph">[USER TO CONFIRM: పిల్లల వయసు / తరగతి పరిధి, పిల్లలు కూర్చోవచ్చా]</span></div></details>
+      <details><summary>Recording ఇస్తారా?</summary><div class="a"><span class="ph">[USER TO CONFIRM: Recording ఇస్తారా లేదా]</span></div></details>
+      <details><summary>నా పిల్ల Memory Champion అవుతారా?</summary><div class="a">ఎవరూ Guarantee ఇవ్వలేరు. Memory ఒక Skill, Practice తో పెరుగుతుంది. ఈ Masterclass లో ఆ దిశగా సరైన మొదటి పద్ధతులు చూపిస్తాను.</div></details>
       <details><summary>Tuitions / Coaching మానేయాలా?</summary><div class="a">అవసరం లేదు. ఇంట్లో మీరు చేయగలిగే Environment, Habits, Memory Techniques గురించి చెబుతాను. ఇవి ఇప్పటి చదువుకి తోడుగా ఉంటాయి.</div></details>
-      <details><summary>Recording ఇస్తారా? ఎక్కడ జరుగుతుంది?</summary><div class="a"><span class="ph">[USER TO CONFIRM: Zoom / Google Meet, Recording ఇస్తారా లేదా]</span> Register అయిన తర్వాత Joining link WhatsApp లో వస్తుంది.</div></details>
-      <details><summary>చివర్లో ఏమైనా అమ్ముతారా?</summary><div class="a"><span class="ph">[USER TO CONFIRM: Webinar చివర్లో ఏదైనా Program / Offer ఉంటే ఇక్కడ నిజాయితీగా చెప్పండి. లేకపోతే "లేదు, పూర్తిగా Education" అని రాయండి.]</span></div></details>
+      <details><summary>చివర్లో ఏమైనా అమ్ముతారా?</summary><div class="a"><span class="ph">[USER TO CONFIRM: Masterclass చివర్లో ఏదైనా Program / Offer ఉంటే ఇక్కడ ముందే నిజాయితీగా చెప్పండి. లేకపోతే "లేదు, పూర్తిగా Education" అని రాయండి.]</span></div></details>
     </div>
   </div>
 </section>
 
 <!-- HOST -->
-<section class="alt">
+<section>
   <div class="wrap">
     <div class="mentor">
-      <div class="mentor-photo"><img src="host-hero.jpg" width="852" height="1280" loading="lazy" alt="Webinar host in a blue blazer"></div>
+      <div class="mentor-photo"><img src="host-hero.jpg" width="852" height="1280" loading="lazy" alt="Masterclass host in a blue blazer"></div>
       <div>
         <span class="eyebrow">👨‍💼 Meet Your Host</span>
         <h2 style="margin-top:14px" class="js-host">[YOUR NAME]</h2>
         <div class="title">Memory Trainer · <span class="ph">[USER TO FILL: your title / academy name]</span></div>
-        <p>Telugu Parents కి Memory, Learning Skills నేర్పిస్తారు. ఈ Webinar లో అవి Simple గా, మీ ఇంట్లో వాడుకునేలా చెబుతారు.</p>
+        <p>Telugu Parents కి Memory, Learning Skills నేర్పిస్తారు. ఈ Masterclass లో అవి Simple గా, మీ ఇంట్లో వాడుకునేలా చెబుతారు.</p>
         <ul class="mlist">
           <li><span class="ph">[USER TO FILL: years of experience]</span></li>
           <li><span class="ph">[USER TO FILL: number of students / parents trained]</span></li>
           <li><span class="ph">[USER TO FILL: awards, records, media or certifications you can prove]</span></li>
         </ul>
-        <p class="journey">“Memory అనేది పుట్టుకతో వచ్చే Talent కాదు, నేర్చుకోగలిగే Skill. ఈ Webinar అదే చూపిస్తుంది.”</p>
+        <p class="journey">“Memory అనేది పుట్టుకతో వచ్చే Talent కాదు, నేర్చుకోగలిగే Skill. ఈ Masterclass అదే చూపిస్తుంది.”</p>
       </div>
     </div>
   </div>
 </section>
 
 <!-- FINAL CTA -->
-<section class="final-cta" id="register">
+<section class="final-cta alt" id="register">
   <div class="wrap">
     <div class="final-hook">
-      <span class="eyebrow">🚀 మీ పిల్లల Future కోసం ఈ రోజే</span>
-      <p class="big">"తర్వాత చూద్దాం" అని ఇంకో సంవత్సరం వాయిదా వేయకండి. <span class="gold">మీ పిల్లల Memory, Focus, Confidence కోసం ఈ 3 Secrets తెలుసుకోండి.</span></p>
-      <p>90 నిమిషాలు. Free. Live. Telugu లో.</p>
+      <p class="big">Seats పరిమితం. <span class="gold">మీ Seat ఇప్పుడే Hold చేయండి.</span></p>
+      <p>Seats నిండగానే Registration ఆగిపోవచ్చు. Free. Live.</p>
     </div>
-    <div class="cta-wrap"><a href="#register" class="gbtn" data-open><span class="livetag">● ATTEND LIVE</span><b>YES! నా Free Seat Book చేయండి →</b><small>పూర్తిగా FREE · 90 నిమిషాలు · Live</small></a></div>
+    <div class="cta-wrap"><a href="#register" class="gbtn pulse" data-open><span class="livetag">● LIMITED SEATS</span><b>YES! నా Seat Hold చేయండి →</b><small>పూర్తిగా FREE · 90 నిమిషాలు · Live</small></a></div>
   </div>
 </section>
 
 <footer>
   <div class="wrap">
     <div class="fb">Brain <b>Potential</b> Masterclass</div>
-    <p class="disc">చూపిన Results typical కాదు, Guarantee కాదు. Individual Practice, Effort మీద ఆధారపడతాయి. ఇది Educational Webinar.<br><br>© 2026 <span class="js-host">[YOUR NAME]</span>. All Rights Reserved.</p>
+    <p class="disc">చూపిన Results typical కాదు, Guarantee కాదు. Individual Practice, Effort మీద ఆధారపడతాయి. ఇది Educational Masterclass.<br><br>© 2026 <span class="js-host">[YOUR NAME]</span>. All Rights Reserved.</p>
   </div>
 </footer>
 
 <!-- REGISTRATION MODAL -->
-<div class="modal" id="reg-modal" role="dialog" aria-modal="true" aria-label="Free Seat Book చేయండి" hidden>
+<div class="modal" id="reg-modal" role="dialog" aria-modal="true" aria-label="Seat Hold చేయండి" hidden>
   <div class="modal-bg" data-close></div>
   <div class="modal-box card">
     <button type="button" class="mclose" data-close aria-label="Close">×</button>
-    <p class="price-line"><span class="free">FREE</span> · 90 నిమిషాలు · Live · Telugu</p>
+    <p class="price-line"><span class="free">FREE</span> · <span class="js-seats">Limited Seats</span> · 90 నిమిషాలు · <span class="js-platform">Zoom</span></p>
     <p style="margin-bottom:4px;font-weight:600"><span class="js-date">[తేదీ]</span> · <span class="js-time">[టైమ్]</span></p>
     <div class="steps-bar"><span class="on" id="sb1">1. Quick Questions</span><span id="sb2">2. మీ Details</span></div>
     <form id="reg-form" novalidate>
       <div id="step1">
-        <label class="lbl" for="f-class">Q1. మీ పిల్లలు ఏ తరగతిలో ఉన్నారు?</label>
+        <div class="fitbox">🚫 "ఒక్క రోజులో Topper" లాంటి Miracle Results కోసం వెతికే వాళ్ళకి కాదు.<br>✅ పిల్లల Memory, Focus, Confidence కోసం ఇంట్లో Practical Steps అమలు చేయాలనుకునే Parents కోసం.</div>
+        <label class="lbl" for="f-who">Q1. మీరు ఎవరు?</label>
+        <select class="field" id="f-who"><option value="">Select చేయండి</option><option>తల్లి (Mother)</option><option>తండ్రి (Father)</option><option>ఇద్దరూ కలిసి వస్తాం</option><option>Guardian</option></select>
+        <label class="lbl" for="f-class">Q2. మీ పిల్లలు ఏ తరగతిలో ఉన్నారు?</label>
         <select class="field" id="f-class"><option value="">Select చేయండి</option><option>1–3 తరగతి</option><option>4–5 తరగతి</option><option>6–8 తరగతి</option><option>9–10 తరగతి</option><option>Intermediate / ఆ పైన</option></select>
-        <label class="lbl" for="f-challenge">Q2. మీ పిల్లల్లో ఎక్కువగా కనిపించే సమస్య?</label>
+        <label class="lbl" for="f-challenge">Q3. మీ పిల్లల్లో ఎక్కువగా కనిపించే సమస్య?</label>
         <select class="field" id="f-challenge"><option value="">Select చేయండి</option><option>చదివింది మర్చిపోవడం</option><option>Concentration లేకపోవడం</option><option>నెమ్మదిగా గుర్తుపెట్టుకోవడం</option><option>Confidence లేకపోవడం</option><option>Mobile Addiction</option><option>Junk Food అలవాటు</option></select>
-        <p class="err" id="e1" hidden>రెండు ప్రశ్నలకూ Select చేయండి.</p>
+        <label class="lbl" for="f-live">Q4. ఆ రోజు, ఆ సమయానికి Live కి రాగలరా?</label>
+        <select class="field" id="f-live"><option value="">Select చేయండి</option><option value="yes">అవును, Live కి వస్తాను</option><option value="part">కొంత సేపు మాత్రమే రాగలను</option></select>
+        <label class="lbl" for="f-commit">Q5. నేర్చుకున్న Steps ని ఇంట్లో పిల్లలతో అమలు చేయడానికి మీరు ఎంత Committed?</label>
+        <select class="field" id="f-commit"><option value="">Select చేయండి</option><option value="yes">✅ అవును, నేను 100% Committed</option><option value="maybe">🤔 బహుశా</option><option value="not_now">❌ ఈసారి కాదు</option></select>
+        <p class="note-box" id="commit-note" hidden></p>
+        <p class="err" id="e1" hidden>అన్ని ప్రశ్నలకూ Select చేయండి.</p>
         <button type="button" class="btn" id="f-next">తర్వాత →</button>
       </div>
       <div id="step2" hidden>
         <input class="field" id="f-name" type="text" placeholder="మీ పేరు" autocomplete="name" aria-label="మీ పేరు">
         <input class="field" id="f-phone" type="tel" placeholder="WhatsApp Number (Joining link ఇక్కడికి వస్తుంది)" inputmode="tel" autocomplete="tel" aria-label="WhatsApp Number">
         <input class="field" id="f-town" type="text" placeholder="మీ ఊరు" autocomplete="address-level2" aria-label="మీ ఊరు">
-        <label class="lbl" for="f-ask">ఈ Webinar లో మీరు అడగాలనుకునే ఒక్క ప్రశ్న?</label>
-        <textarea class="field" id="f-ask" rows="2" placeholder="మీ ప్రశ్న (optional)"></textarea>
-        <p class="err" id="e2" hidden>పేరు, WhatsApp Number, ఊరు నింపండి.</p>
+        <label class="lbl" for="f-why">ఈ Masterclass తర్వాత మీ పిల్లల్లో ఏం మారాలని కోరుకుంటున్నారు?</label>
+        <textarea class="field" id="f-why" rows="2" placeholder="మీ మాటల్లో, ఒక్క లైన్ చాలు"></textarea>
+        <label class="lbl" for="f-ask">మీరు నన్ను అడగాలనుకునే ఒక్క ప్రశ్న? (optional)</label>
+        <textarea class="field" id="f-ask" rows="2" placeholder="మీ ప్రశ్న"></textarea>
+        <label class="pledge"><input type="checkbox" id="f-pledge"><span>నేను Live కి హాజరై, నేర్చుకున్న Steps ని ఇంట్లో అమలు చేస్తానని మాట ఇస్తున్నాను.</span></label>
+        <p class="err" id="e2" hidden>పేరు, WhatsApp Number, ఊరు నింపి, ఈ మాట ఇవ్వండి.</p>
         <a class="gbtn" id="f-submit" href="#register" target="_blank" rel="noopener">YES! WhatsApp లో Seat Confirm చేయండి →</a>
         <button type="button" class="back" id="f-back">← వెనక్కి</button>
       </div>
     </form>
-    <p class="form-note">🔒 మీ Number ని Webinar updates కోసం మాత్రమే వాడతాం. బటన్ నొక్కగానే WhatsApp లో మీ వివరాలతో Message సిద్ధంగా ఉంటుంది, Send నొక్కండి.</p>
+    <p class="form-note">🔒 మీ Number ని Masterclass updates కోసం మాత్రమే వాడతాం. బటన్ నొక్కగానే WhatsApp లో మీ వివరాలతో Message సిద్ధంగా ఉంటుంది, Send నొక్కండి.</p>
   </div>
 </div>
 
 <div class="sticky" id="sbar">
   <span class="sinfo"><b class="js-date">[తేదీ]</b> · 90 Min · <b>FREE</b></span>
-  <a href="#register" class="btn" data-open><span class="livetag sm">● LIVE</span>Free Seat Book చేయండి →</a>
+  <a href="#register" class="btn" data-open><span class="livetag sm">● LIVE</span>Seat Hold చేయండి →</a>
 </div>
 
 <script>
@@ -498,7 +444,8 @@ const CONFIG = {
   platform: "Zoom",
   host: "[YOUR NAME]",
   whatsapp: "91XXXXXXXXXX",      // your WhatsApp number with country code, digits only
-  start: "",                     // e.g. "2026-12-20T11:00:00+05:30" to show the countdown; leave "" to hide it
+  seats: "",                     // a REAL seat limit, e.g. 100 shows "మొదటి 100 మందికే"; leave "" to show "Limited Seats"
+  start: "",                     // e.g. "2026-12-20T11:00:00+05:30" shows the countdown; leave "" to hide it
   webinar: "Unlock Your Child's Brain Potential Masterclass"
 };
 /* --------------------------- */
@@ -507,46 +454,47 @@ $$(".js-date").forEach(e => e.textContent = CONFIG.date);
 $$(".js-time").forEach(e => e.textContent = CONFIG.time);
 $$(".js-platform").forEach(e => e.textContent = CONFIG.platform);
 $$(".js-host").forEach(e => e.textContent = CONFIG.host);
+if(CONFIG.seats) $$(".js-seats").forEach(e => e.textContent = "మొదటి " + CONFIG.seats + " మందికే");
 
 // sticky bars
 const nav = $("#nav"), sbar = $("#sbar");
 function onScroll(){ const y = scrollY > 520; nav.classList.toggle("show", y); sbar.classList.toggle("show", y); }
 addEventListener("scroll", onScroll, {passive:true}); onScroll();
 
-// tick list
-const CH = ["చదివిన పాఠం కొంచెం సేపటికే మర్చిపోతారు","కూర్చున్న 10 నిమిషాలకే Concentration పోతుంది","ఎక్కాలు, పద్యాలు, Spellings నేర్చుకోవడానికి చాలా Time పడుతుంది","జవాబు తెలుసు, కానీ Class లో చెప్పడానికి Confidence ఉండదు","Mobile చేతిలో లేకుండా ఉండరు, తీసేస్తే గొడవ","Junk Food కి \"Yes\", ఇంటి భోజనానికి \"No\"","Tuitions, Coaching పెట్టినా ఆశించిన Improvement రావట్లేదు","పిల్లల Future గురించి ఆందోళన, ఏం చేయాలో తెలియదు"];
-$("#chal").innerHTML = CH.map(t => '<li><button type="button" class="chk" aria-pressed="false"><span class="tick">✓</span><span>'+t+'</span></button></li>').join("");
-$$(".chk").forEach(b => b.addEventListener("click", () => {
-  b.setAttribute("aria-pressed", String(b.getAttribute("aria-pressed") !== "true"));
-  const n = $$('.chk[aria-pressed="true"]').length, c = $("#chal-count");
-  c.hidden = n === 0; c.textContent = n + " / " + CH.length + " Tick చేశారు";
-}));
-
 // modal
 const modal = $("#reg-modal"); let lastFocus = null;
-function openModal(e){ if(e) e.preventDefault(); lastFocus = document.activeElement; modal.hidden = false; document.body.style.overflow = "hidden"; showStep(1); setTimeout(()=>$("#f-class").focus(),30); }
+function openModal(e){ if(e) e.preventDefault(); lastFocus = document.activeElement; modal.hidden = false; document.body.style.overflow = "hidden"; showStep(1); setTimeout(()=>$("#f-who").focus(),30); }
 function closeModal(){ modal.hidden = true; document.body.style.overflow = ""; if(lastFocus) lastFocus.focus(); }
 $$("[data-open]").forEach(a => a.addEventListener("click", openModal));
 $$("[data-close]").forEach(a => a.addEventListener("click", closeModal));
 addEventListener("keydown", e => { if(e.key === "Escape" && !modal.hidden) closeModal(); });
 
 function showStep(n){ $("#step1").hidden = n !== 1; $("#step2").hidden = n !== 2; $("#sb1").classList.toggle("on", n === 1); $("#sb2").classList.toggle("on", n === 2); }
+$("#f-commit").addEventListener("change", () => {
+  const v = $("#f-commit").value, n = $("#commit-note");
+  n.hidden = !(v === "maybe" || v === "not_now");
+  n.className = "note-box " + (v === "not_now" ? "stop" : "soft");
+  n.textContent = v === "not_now" ? "పర్వాలేదు. ఈ Masterclass ఇంట్లో అమలు చేయాలనుకునే Parents కోసం. మీరు సిద్ధమైనప్పుడు మళ్ళీ రండి." : "మంచిది. Live లో చూసినవి ఇంట్లో ఒక్కటైనా అమలు చేస్తే చాలు, అదే మొదటి అడుగు.";
+});
 $("#f-next").addEventListener("click", () => {
-  const ok = $("#f-class").value && $("#f-challenge").value;
-  $("#e1").hidden = !!ok; if(ok){ showStep(2); $("#f-name").focus(); buildLink(); }
+  const ids = ["f-who","f-class","f-challenge","f-live","f-commit"];
+  const ok = ids.every(id => $("#"+id).value) && $("#f-commit").value !== "not_now";
+  $("#e1").hidden = ids.every(id => $("#"+id).value); if(ok){ showStep(2); $("#f-name").focus(); buildLink(); }
 });
 $("#f-back").addEventListener("click", () => showStep(1));
 
 function buildLink(){
-  const msg = "Namaste, nenu " + ($("#f-name").value.trim() || "[peru]") + " (" + ($("#f-town").value.trim() || "[ooru]") + "). '" + CONFIG.webinar + "' (" + CONFIG.date + ", " + CONFIG.time + ") ki free seat confirm cheyyandi.\nPilla class: " + $("#f-class").value + "\nSamasya: " + $("#f-challenge").value + "\nNaa number: " + ($("#f-phone").value.trim() || "[number]") + ($("#f-ask").value.trim() ? "\nPrashna: " + $("#f-ask").value.trim() : "");
+  const v = id => $("#"+id).value.trim();
+  const msg = "Namaste, nenu " + (v("f-name") || "[peru]") + " (" + (v("f-town") || "[ooru]") + "). '" + CONFIG.webinar + "' (" + CONFIG.date + ", " + CONFIG.time + ") ki free seat hold cheyyandi.\nNenu: " + v("f-who") + "\nPilla class: " + v("f-class") + "\nSamasya: " + v("f-challenge") + "\nNaa number: " + (v("f-phone") || "[number]") + (v("f-why") ? "\nKorukunedi: " + v("f-why") : "") + (v("f-ask") ? "\nPrashna: " + v("f-ask") : "");
   $("#f-submit").href = "https://wa.me/" + CONFIG.whatsapp + "?text=" + encodeURIComponent(msg);
 }
-["f-name","f-phone","f-town","f-ask","f-class","f-challenge"].forEach(id => $("#"+id).addEventListener("input", buildLink));
+["f-name","f-phone","f-town","f-why","f-ask","f-who","f-class","f-challenge","f-live"].forEach(id => $("#"+id).addEventListener("input", buildLink));
 $("#f-submit").addEventListener("click", e => {
   const bad = ["f-name","f-phone","f-town"].filter(id => !$("#"+id).value.trim());
   ["f-name","f-phone","f-town"].forEach(id => $("#"+id).classList.toggle("bad", bad.includes(id)));
-  $("#e2").hidden = bad.length === 0;
-  if(bad.length){ e.preventDefault(); $("#"+bad[0]).focus(); }
+  const noPledge = !$("#f-pledge").checked;
+  $("#e2").hidden = bad.length === 0 && !noPledge;
+  if(bad.length){ e.preventDefault(); $("#"+bad[0]).focus(); } else if(noPledge){ e.preventDefault(); $("#f-pledge").focus(); }
 });
 $("#reg-form").addEventListener("submit", e => e.preventDefault());
 

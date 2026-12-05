@@ -7,360 +7,417 @@
 <meta name="description" content="FREE 90-minute live Telugu masterclass for parents: 3 secrets of learning environment, habits, and academic + memory skills for your child.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700;800&family=Anek+Telugu:wght@500;600;700;800&family=Noto+Sans+Telugu:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700;800;900&family=Noto+Sans+Telugu:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
 <style>
-/* BRAND: "Midnight & Marigold".
-   Midnight navy = trust and intellect. Marigold = achievement and Telugu festive warmth (every CTA).
-   Neuron teal = growth and the brain (diagrams, icons, success).
-   Layout idea: navy neuron-constellation hero, light sections for reading, one interactive memory challenge as the signature moment. */
+/* Layout idea: reference-page system. Alternating white / lilac / deep-indigo bands, amber gradient CTA, violet accents, photo-led hero beside an event card. */
 :root{
-  --navy:#0c2340; --navy-2:#12335c; --navy-3:#1b4577;
-  --gold:#ffb41f; --gold-2:#ff9f0a; --gold-ink:#3a2500;
-  --teal:#0fb5a5; --teal-d:#0a8a7e; --mint:#e6f6f3;
-  --coral:#ff6b57;
-  --cloud:#f4f8fb; --paper:#ffffff;
-  --ink:#0b1b2e; --sub:#52627a; --line:#dce6ee;
-  --on-navy:#c9d8ea;
-  --display:"Outfit","Anek Telugu",system-ui,sans-serif;
-  --body:"Noto Sans Telugu","Outfit",system-ui,sans-serif;
-  --shadow:0 18px 40px -20px rgba(12,35,64,.45);
-  --maxw:1120px;
+  --bg:#ffffff; --bg2:#f6f4fc; --surface2:#faf9ff;
+  --ink:#14121f; --sub:#5b5670; --muted:#8b8794; --line:#e7e3f2;
+  --violet:#6d4bff; --indigo:#1a1046; --indigo-2:#2b1a75; --bg-dark:#140b33;
+  --amber:#ff7a00; --amber-2:#ff9d2e; --sun:#ffd778;
+  --grad-gold:linear-gradient(135deg,#ff9d2e,#ff7a00);
+  --red:#e5484d; --red-soft:#fff1f1; --green:#16a34a; --green-soft:#ecfdf3;
+  --on-dark-sub:#cfc8ee;
+  --shadow:0 18px 40px -18px rgba(43,26,117,.35); --shadow-sm:0 6px 20px -10px rgba(43,26,117,.30);
+  --maxw:1140px; --radius:20px;
+  --font:"Poppins","Noto Sans Telugu",system-ui,sans-serif;
   color-scheme:light;
 }
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{margin:0;font-family:var(--body);background:var(--paper);color:var(--ink);font-size:17px;line-height:1.75;-webkit-font-smoothing:antialiased;overflow-x:hidden}
-img{max-width:100%;display:block}
+body{margin:0;font-family:var(--font);background:var(--bg);color:var(--ink);line-height:1.7;-webkit-font-smoothing:antialiased;overflow-x:hidden}
 .wrap{width:100%;max-width:var(--maxw);margin:0 auto;padding-inline:20px}
-h1,h2,h3{font-family:var(--display);margin:0;line-height:1.3;font-weight:800;letter-spacing:-.005em;color:var(--ink);text-wrap:balance}
-h2{font-size:clamp(1.55rem,4.2vw,2.5rem)} h3{font-size:1.15rem}
-p{margin:0;color:var(--sub)} ul{margin:0;padding:0;list-style:none}
-section{padding-block:72px;position:relative}
-.cloud{background:var(--cloud)} .mint{background:var(--mint)}
-.navy{background:var(--navy);color:#fff}
-.navy h2,.navy h3{color:#fff} .navy p{color:var(--on-navy)}
-:focus-visible{outline:3px solid var(--teal);outline-offset:3px}
-.navy :focus-visible{outline-color:var(--gold)}
-.hl{background:linear-gradient(transparent 62%,rgba(255,180,31,.55) 62% 92%,transparent 92%);padding:0 2px}
-.navy .hl{background:none;color:var(--gold)}
-.tl{color:var(--teal-d)} .navy .tl{color:#4fe0d0}
+img{max-width:100%;display:block}
+h1,h2,h3{margin:0;line-height:1.32;font-weight:800;letter-spacing:-.01em;color:var(--ink);text-wrap:balance}
+h2{font-size:clamp(1.55rem,4.4vw,2.5rem)} h3{font-size:1.12rem}
+p{margin:0;color:var(--sub)} ul{margin:0;padding:0}
+section{padding-block:64px;position:relative}
+.alt{background:var(--bg2)}
+.gold{background:var(--grad-gold);-webkit-background-clip:text;background-clip:text;color:transparent}
+.u-gold{color:var(--amber);text-decoration:underline;text-decoration-color:rgba(255,122,0,.55);text-underline-offset:6px;text-decoration-thickness:2px}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;background:rgba(109,75,255,.10);border:1px solid rgba(109,75,255,.28);color:var(--violet);font-weight:700;font-size:.78rem;letter-spacing:.1em;text-transform:uppercase;padding:7px 15px;border-radius:40px}
+.dark .eyebrow{background:rgba(255,157,46,.12);border-color:rgba(255,157,46,.4);color:var(--sun)}
+.sec-head{text-align:center;max-width:820px;margin:0 auto 40px}
+.sec-head h2{margin-top:14px} .sec-head p{margin-top:14px;font-size:1.05rem}
+.dark{background:radial-gradient(900px 480px at 85% 0%,rgba(109,75,255,.45),transparent 60%),radial-gradient(700px 460px at 0% 100%,rgba(255,122,0,.16),transparent 60%),linear-gradient(160deg,var(--bg-dark),#1c1147 75%);color:#fff}
+.dark h2,.dark h3{color:#fff} .dark p{color:var(--on-dark-sub)}
+:focus-visible{outline:3px solid var(--violet);outline-offset:3px}
+.dark :focus-visible{outline-color:var(--sun)}
 
-.kicker{display:inline-flex;align-items:center;gap:10px;font-family:var(--display);font-weight:700;font-size:.8rem;letter-spacing:.16em;text-transform:uppercase;color:var(--teal-d)}
-.kicker::before{content:"";width:26px;height:3px;border-radius:3px;background:var(--gold)}
-.navy .kicker{color:#4fe0d0}
-.sec-head{max-width:800px;margin:0 auto 42px;text-align:center}
-.sec-head .kicker{margin-bottom:12px}
-.sec-head p{margin-top:14px;font-size:1.05rem}
+/* CTA button */
+.gbtn,.btn{position:relative;display:inline-flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;background:var(--grad-gold);color:#fff;font-family:var(--font);font-weight:800;font-size:clamp(1rem,2.5vw,1.14rem);line-height:1.35;padding:16px 32px;border-radius:60px;border:0;cursor:pointer;text-decoration:none;text-align:center;overflow:hidden;box-shadow:0 16px 36px -12px rgba(255,122,0,.65);transition:transform .15s,box-shadow .15s}
+.gbtn:hover,.btn:hover{transform:translateY(-2px);box-shadow:0 20px 46px -12px rgba(255,122,0,.85)}
+.gbtn::after,.btn::after{content:"";position:absolute;top:0;left:-120%;width:60%;height:100%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.5),transparent);transform:skewX(-18deg);animation:shine 3.6s infinite}
+@keyframes shine{0%,60%{left:-120%}100%{left:130%}}
+.gbtn small,.btn small{font-size:.74rem;font-weight:600;opacity:.95}
+.livetag{display:inline-flex;align-items:center;gap:6px;font-size:.68rem;font-weight:800;letter-spacing:.12em;background:rgba(0,0,0,.22);padding:2px 10px;border-radius:20px}
+.livetag.sm{margin-right:8px}
+.cta-wrap{text-align:center;margin-top:36px;display:flex;flex-direction:column;align-items:center;gap:10px}
 
-/* CTA */
-.cta,.btn{position:relative;display:inline-flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;font-family:var(--display);font-weight:800;font-size:clamp(1rem,2.4vw,1.15rem);line-height:1.35;color:var(--gold-ink);background:linear-gradient(135deg,#ffc94d,var(--gold-2));padding:16px 34px;border-radius:14px;border:0;cursor:pointer;text-decoration:none;text-align:center;overflow:hidden;box-shadow:0 6px 0 #c47a00,0 18px 30px -12px rgba(255,159,10,.7);transition:transform .12s,box-shadow .12s}
-.cta:hover,.btn:hover{transform:translateY(3px);box-shadow:0 3px 0 #c47a00,0 10px 20px -10px rgba(255,159,10,.7)}
-.cta small,.btn small{font-size:.76rem;font-weight:600;opacity:.85}
-.tag{display:inline-flex;align-items:center;gap:6px;font-size:.66rem;font-weight:800;letter-spacing:.14em;background:var(--navy);color:var(--gold);padding:2px 10px;border-radius:20px}
-.tag::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--gold);animation:blink 1.3s infinite}
-@keyframes blink{50%{opacity:.25}}
-.cta-wrap{text-align:center;margin-top:38px;display:flex;flex-direction:column;align-items:center;gap:10px}
-
-/* bars */
-.topbar{background:var(--navy);color:#fff;text-align:center;padding:9px 14px;font-size:.84rem;font-weight:600;border-bottom:1px solid rgba(255,255,255,.08)}
-.topbar b{color:var(--gold)}
-.nav{position:fixed;top:0;left:0;right:0;z-index:60;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 20px;background:rgba(255,255,255,.96);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);transform:translateY(-110%);transition:transform .3s}
+/* nav + topbar + sticky */
+.nav{position:fixed;top:0;left:0;right:0;z-index:60;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 20px;background:rgba(255,255,255,.95);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);transform:translateY(-110%);transition:transform .3s}
 .nav.show{transform:none}
-.nav .brand{font-family:var(--display);font-weight:800;color:var(--navy)} .nav .brand b{color:var(--teal-d)}
-.nav .btn{padding:10px 20px;font-size:.9rem;flex-direction:row;box-shadow:0 4px 0 #c47a00}
-.sticky{position:fixed;left:0;right:0;bottom:0;z-index:55;background:rgba(255,255,255,.97);backdrop-filter:blur(8px);border-top:3px solid var(--gold);padding:10px 18px calc(10px + env(safe-area-inset-bottom,0px));display:flex;align-items:center;justify-content:center;gap:18px;transform:translateY(110%);transition:transform .3s}
+.nav .brand{font-weight:800;color:var(--indigo)} .nav .brand b{color:var(--violet)}
+.nav .btn{padding:10px 20px;font-size:.9rem;flex-direction:row}
+.topbar{background:linear-gradient(90deg,var(--indigo),var(--indigo-2));color:#fff;text-align:center;padding:9px 14px;font-size:.84rem;font-weight:600}
+.topbar b{color:var(--amber-2)} .topbar .dot{color:#ff6b6b;animation:blink 1.3s infinite}
+@keyframes blink{50%{opacity:.25}}
+.sticky{position:fixed;left:0;right:0;bottom:0;z-index:55;background:rgba(255,255,255,.97);backdrop-filter:blur(8px);border-top:2px solid var(--violet);padding:10px 18px calc(10px + env(safe-area-inset-bottom,0px));display:flex;align-items:center;justify-content:center;gap:18px;transform:translateY(110%);transition:transform .3s}
 .sticky.show{transform:none}
-.sticky .sinfo{font-weight:700;font-size:.92rem;color:var(--ink)} .sticky .sinfo b{color:var(--teal-d)}
+.sticky .sinfo{color:var(--ink);font-weight:700;font-size:.92rem} .sticky .sinfo b{color:var(--violet)}
 .sticky .btn{padding:12px 26px;flex-direction:row}
 
 /* hero */
-.hero{position:relative;overflow:hidden;padding:44px 0 64px;background:radial-gradient(900px 520px at 85% 10%,rgba(15,181,165,.28),transparent 60%),radial-gradient(700px 460px at 0% 100%,rgba(255,180,31,.14),transparent 60%),linear-gradient(165deg,#0a1d36,var(--navy) 55%,#10305a)}
-.net{position:absolute;inset:0;width:100%;height:100%;opacity:.5;pointer-events:none}
-.hero .wrap{position:relative}
-.badge{display:inline-flex;flex-direction:column;align-items:center;gap:3px;padding:12px 28px 13px;border:2px solid rgba(79,224,208,.7);border-radius:20px;background:#0d3550;box-shadow:0 0 44px -14px rgba(79,224,208,.8);position:relative;z-index:1;text-align:center;max-width:100%}
-.badge .l1{font-family:var(--display);font-weight:800;color:#fff;letter-spacing:.06em;font-size:clamp(14px,3.8vw,23px)}
-.badge .l2{font-family:var(--display);font-weight:700;color:var(--gold);letter-spacing:.16em;font-size:clamp(10px,2.6vw,13px)}
-.hero-head{text-align:center;max-width:960px;margin:0 auto 34px}
-.hero-head .badge{margin-bottom:22px}
-.hero h1{color:#fff;font-size:clamp(1.65rem,4.6vw,2.85rem);margin-bottom:16px}
-.hero h1 em{font-style:normal;color:var(--gold)}
-.hero .sub{color:var(--on-navy);font-size:clamp(1rem,2.4vw,1.15rem);max-width:760px;margin:0 auto}
-.hero .sub b{color:#fff}
-.pills{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:20px}
-.pills span{display:inline-flex;align-items:center;gap:8px;font-weight:600;font-size:.88rem;padding:7px 14px;border-radius:30px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.2);color:#fff}
-.pills span::before{content:"";width:16px;height:16px;border-radius:50%;background:var(--teal) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M4.5 8.4l2.3 2.3 4.7-5' fill='none' stroke='white' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/100% no-repeat}
-.pills .solid{background:var(--gold);border-color:var(--gold);color:var(--gold-ink);font-weight:700}
-.pills .solid::before{background:var(--navy) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M4.5 8.4l2.3 2.3 4.7-5' fill='none' stroke='%23ffb41f' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/100% no-repeat}
-.hero-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:28px;align-items:stretch}
-.stage{position:relative;border-radius:26px;overflow:hidden;display:flex;justify-content:center;align-items:flex-end;min-height:460px;background:linear-gradient(170deg,var(--navy-3),#0b2a4d);border:1px solid rgba(255,255,255,.16)}
-.stage::before{content:"";position:absolute;width:78%;aspect-ratio:1;left:11%;bottom:-8%;border-radius:50%;background:radial-gradient(circle at 40% 35%,#ffd36b,var(--gold-2));opacity:.95}
-.stage img{position:relative;width:auto;max-width:94%;max-height:520px;height:auto}
-.stage .chip{position:absolute;top:16px;left:16px;z-index:1;font-family:var(--display);font-weight:700;font-size:.74rem;letter-spacing:.06em;color:#fff;background:rgba(12,35,64,.75);border:1px solid rgba(79,224,208,.5);padding:6px 12px;border-radius:30px}
-.card{background:#fff;border-radius:24px;padding:28px 26px;box-shadow:0 34px 60px -26px rgba(0,0,0,.6);color:var(--ink)}
-.rc{display:flex;flex-direction:column;justify-content:center;gap:14px;text-align:center}
-.rc .join{font-family:var(--display);color:var(--navy);font-weight:800;font-size:clamp(1.1rem,2.4vw,1.3rem);line-height:1.5}
+.hero{padding-block:34px 56px;overflow:hidden}
+.hero-head{text-align:center;max-width:980px;margin:0 auto 30px}
+.opb{display:inline-flex;flex-direction:column;align-items:center;gap:4px;max-width:100%;margin:0 auto 20px;padding:12px 28px 13px;border:2px solid rgba(255,194,74,.7);border-radius:26px;background:rgba(255,194,74,.08);box-shadow:0 0 40px -12px rgba(255,194,74,.7);font-weight:800;line-height:1.3;text-align:center}
+.opb .l1{color:#fff;letter-spacing:.06em;font-size:clamp(14px,3.8vw,24px)}
+.opb .l2{background:linear-gradient(90deg,#ffd27a,#ff9d2e);-webkit-background-clip:text;background-clip:text;color:transparent;letter-spacing:.14em;font-size:clamp(10px,2.6vw,14px)}
+.hero-head h1{color:#fff;font-size:clamp(1.55rem,4.3vw,2.7rem);margin:6px auto 14px}
+.hero-head h1 .gold{background:linear-gradient(135deg,var(--sun),var(--amber-2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero-head .sub{color:#e5dffb;font-weight:500;font-size:clamp(1rem,2.5vw,1.15rem);max-width:780px;margin:0 auto}
+.hero-head .sub b{color:var(--sun)}
+.skill-pills{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:18px}
+.skill-pills span{font-weight:700;font-size:.88rem;padding:7px 14px;border-radius:30px;background:rgba(255,255,255,.08);border:1px solid rgba(255,215,120,.35);color:var(--sun)}
+.hero-grid{display:grid;grid-template-columns:1fr 1fr;gap:26px;align-items:stretch}
+.herophoto{border-radius:22px;background:linear-gradient(160deg,#3a2278,#c2185b);border:3px solid #fff;overflow:hidden;display:flex;justify-content:center;align-items:flex-end;padding-top:14px}
+.herophoto img{width:auto;max-width:92%;max-height:520px;height:auto}
+.card{background:#fff;border:1px solid var(--line);border-radius:22px;padding:26px 24px;box-shadow:0 30px 60px -20px rgba(0,0,0,.5);color:var(--ink)}
+.rc{display:flex;flex-direction:column;text-align:center;justify-content:center;gap:12px}
+.rc .join{color:var(--indigo);font-weight:800;font-size:clamp(1.05rem,2.4vw,1.25rem);line-height:1.5}
 .tiles{display:grid;grid-template-columns:1fr 1fr;gap:10px;text-align:left}
-.tile{display:flex;gap:10px;align-items:center;background:var(--cloud);border:1px solid var(--line);border-radius:14px;padding:10px 12px}
-.ti{flex:none;width:38px;height:38px;border-radius:11px;display:grid;place-items:center;background:var(--navy);color:var(--gold)}
-.tile small{display:block;font-size:.66rem;color:var(--sub);text-transform:uppercase;letter-spacing:.1em;line-height:1.2}
+.tile{display:flex;gap:10px;align-items:center;background:var(--surface2);border:1px solid var(--line);border-radius:14px;padding:10px 12px}
+.ti{flex:none;width:38px;height:38px;border-radius:11px;display:grid;place-items:center;background:linear-gradient(135deg,var(--violet),var(--indigo-2));color:#fff}
+.tile small{display:block;font-size:.68rem;color:var(--muted);text-transform:uppercase;letter-spacing:.08em;line-height:1.2}
 .tile b{font-size:.92rem;color:var(--ink);line-height:1.3;display:block}
-.cdrow[hidden]{display:none}
-.cdl{font-weight:700;color:var(--teal-d);margin-bottom:6px;font-size:.9rem}
+.cdrow{text-align:center}
+.cdl{font-weight:800;color:var(--amber);margin-bottom:6px;font-size:.9rem}
 .cdn{display:flex;justify-content:center;gap:10px}
-.cdn div{width:68px;height:68px;border-radius:16px;background:var(--navy);display:grid;place-items:center;align-content:center}
-.cdn b{font-family:var(--display);font-size:1.4rem;line-height:1;color:var(--gold);font-variant-numeric:tabular-nums} .cdn small{font-size:.6rem;color:var(--on-navy)}
-.incl{font-size:.88rem} .incl mark{background:var(--mint);color:var(--teal-d);font-weight:700;padding:1px 7px;border-radius:6px}
-.disc{max-width:780px;margin:20px auto 0;text-align:center;font-size:.8rem;color:#8aa3c0}
+.cdn div{width:70px;height:70px;border-radius:50%;border:3px solid var(--violet);display:grid;place-items:center;align-content:center}
+.cdn b{font-size:1.35rem;line-height:1;color:var(--indigo);font-variant-numeric:tabular-nums} .cdn small{font-size:.6rem;color:var(--muted)}
+.incl{font-size:.9rem;color:var(--sub)} .incl mark{background:#fff0dc;color:#9a4a00;font-weight:700;padding:1px 6px;border-radius:6px}
+.h2benefits{max-width:980px;margin:28px auto 8px;text-align:left}
+.h2benefits .quote{font-weight:900;font-size:clamp(1.05rem,3vw,1.4rem);color:#ffc24a;text-align:center;margin-bottom:6px}
+.h2benefits .h2t{text-align:center;font-weight:800;color:#fff;margin-bottom:14px}
+.h2list{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:10px 40px}
+.h2list li{font-weight:600;color:#fff}
+.h2list b{color:var(--sun)}
+.hero-disc{max-width:820px;margin:18px auto 0;text-align:center;font-size:.8rem;opacity:.8}
 
-/* real talk */
-.verdict{max-width:800px;margin:0 auto;text-align:center;font-family:var(--display);font-size:clamp(1.1rem,2.8vw,1.4rem);font-weight:700;color:var(--ink);line-height:1.6}
-.verdict p{font-family:var(--body);font-weight:500;font-size:1rem;margin-bottom:6px}
-.pains{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;max-width:900px;margin:30px auto 0}
-.pains span{background:#fff;border:1px solid var(--line);border-left:4px solid var(--coral);border-radius:10px;padding:8px 16px;font-weight:600;font-size:.92rem;color:var(--ink)}
+/* pain / verdict */
+.verdict{max-width:820px;margin:0 auto;text-align:center;font-size:clamp(1.1rem,3vw,1.4rem);font-weight:700;color:var(--ink)}
+.verdict p{color:var(--sub);font-weight:500;font-size:1rem;margin-bottom:6px}
 
-/* memory challenge */
-.game{max-width:860px;margin:0 auto;background:linear-gradient(160deg,var(--navy-2),var(--navy));border:1px solid rgba(255,255,255,.14);border-radius:28px;padding:34px 28px;text-align:center;box-shadow:var(--shadow);position:relative;overflow:hidden}
-.game h2{font-size:clamp(1.4rem,3.6vw,2rem);color:#fff}
-.game .lead{margin:10px auto 22px;max-width:560px;color:var(--on-navy)}
-.board{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;max-width:480px;margin:0 auto 18px}
-.cell{aspect-ratio:1;border-radius:16px;display:grid;place-items:center;background:rgba(255,255,255,.07);border:2px solid rgba(255,255,255,.16);color:#fff;font-family:inherit;font-size:clamp(1.8rem,7vw,2.6rem);cursor:default;transition:transform .12s,border-color .12s,background .12s;padding:0}
-button.cell{cursor:pointer}
-button.cell:hover:not(:disabled){transform:scale(1.04);border-color:var(--gold)}
-.cell.sel{background:rgba(255,180,31,.2);border-color:var(--gold)}
-.cell.ok{background:rgba(15,181,165,.3);border-color:var(--teal)}
-.cell.no{background:rgba(255,107,87,.28);border-color:var(--coral)}
-.cell.miss{border-style:dashed;border-color:var(--teal)}
-.cell.q{font-size:1.5rem;color:var(--on-navy)}
-.timer{height:8px;max-width:480px;margin:0 auto 16px;border-radius:8px;background:rgba(255,255,255,.12);overflow:hidden}
-.timer[hidden]{display:none}
-.timer i{display:block;height:100%;width:100%;background:linear-gradient(90deg,var(--teal),var(--gold));transform-origin:left}
-.gstatus{font-family:var(--display);font-weight:700;color:#fff;min-height:1.6em;margin-bottom:14px}
-.gscore{font-family:var(--display);font-weight:800;font-size:2.4rem;color:var(--gold);line-height:1.1}
-.gscore small{font-size:1rem;color:var(--on-navy)}
-.gbtn2{font-family:var(--display);font-weight:700;border:2px solid rgba(255,255,255,.4);background:transparent;color:#fff;border-radius:12px;padding:10px 22px;cursor:pointer;font-size:1rem}
-.gbtn2:hover{border-color:var(--gold);color:var(--gold)}
-.game [hidden]{display:none!important}
-.game p{color:var(--on-navy)}
+/* tick list */
+.chal{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:12px 18px;max-width:980px;margin:0 auto}
+.chk{width:100%;display:flex;gap:12px;align-items:flex-start;text-align:left;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);border-radius:14px;padding:14px 16px;color:#fff;font:inherit;font-weight:600;line-height:1.55;cursor:pointer;transition:background .15s,border-color .15s}
+.chk:hover{border-color:rgba(255,215,120,.5)}
+.chk .tick{flex:0 0 26px;width:26px;height:26px;border-radius:7px;border:2px solid rgba(255,215,120,.7);color:transparent;display:grid;place-items:center;font-weight:900;font-size:.85rem;margin-top:2px;transition:background .15s}
+.chk[aria-pressed="true"]{background:rgba(255,157,46,.14);border-color:var(--amber-2)}
+.chk[aria-pressed="true"] .tick{background:var(--grad-gold);border-color:transparent;color:#fff}
+.notalone{text-align:center;margin-top:34px}
+.notalone .cnt{font-weight:800;color:var(--sun);margin-bottom:6px}
+.notalone .lead1{font-weight:600}
+.notalone .big{font-size:clamp(1.8rem,6vw,3rem);font-weight:900;color:var(--sun);line-height:1.2;margin:4px 0 8px}
+.notalone .lead2 b{color:#fff}
 
-/* locked */
-.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
-.lock{background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.16);border-radius:20px;padding:26px 22px;display:flex;flex-direction:column;gap:10px;transition:transform .2s,border-color .2s}
-.lock:hover{transform:translateY(-4px);border-color:var(--gold)}
-.lock .ic{width:52px;height:52px;border-radius:14px;display:grid;place-items:center;background:rgba(255,180,31,.14);border:1px solid rgba(255,180,31,.5);color:var(--gold)}
-.lock h3{color:#fff;font-size:1.12rem} .lock p{font-size:.95rem}
+/* benefit cards */
+.bens{display:flex;flex-wrap:wrap;justify-content:center;gap:16px}
+.ben{flex:1 1 190px;max-width:224px;background:linear-gradient(160deg,#2a1866,#1d1050);color:#fff;border-radius:18px;padding:22px 16px;text-align:center}
+.ben .bi{font-size:2rem} .ben h3{color:#ffc24a;margin:8px 0 6px;font-size:1.02rem} .ben p{font-size:.9rem;color:#e9e3ff}
+
+/* why different */
+.whybox{list-style:none;max-width:820px;margin:0 auto;display:flex;flex-direction:column;gap:10px}
+.whybox li{display:flex;gap:12px;align-items:flex-start;background:#fff;border:1px solid var(--line);border-radius:14px;padding:13px 16px;font-weight:600;color:var(--ink)}
+.whybox li span{flex:none;width:24px;height:24px;border-radius:50%;display:grid;place-items:center;font-size:.8rem;font-weight:900;margin-top:2px}
+.whybox .x span{background:var(--red-soft);color:var(--red)} .whybox .ok span{background:var(--green-soft);color:var(--green)}
+.whyline{text-align:center;margin:26px auto 0;max-width:760px;font-size:1.1rem;color:var(--ink);font-weight:600}
+.ba-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px;max-width:900px;margin:34px auto 0}
+.ba{border-radius:20px;padding:22px 20px;border:1px solid var(--line);background:#fff}
+.ba.bad{border-color:#f3c9c9;background:#fff8f8} .ba.good{border-color:#b8e6c8;background:#f4fcf7}
+.ba .bh{font-weight:800;font-size:1.1rem;margin-bottom:10px;color:var(--ink)}
+.ba ul{list-style:none;display:grid;gap:8px} .ba li{display:flex;gap:10px;color:var(--ink);font-weight:500}
+.closers{text-align:center;margin-top:30px;display:grid;gap:8px} .closers .strong{color:var(--ink);font-weight:700}
 
 /* secrets */
-.scard{position:relative;background:#fff;border:1px solid var(--line);border-radius:22px;padding:30px 24px 28px;box-shadow:var(--shadow);overflow:hidden;display:flex;flex-direction:column;gap:12px}
-.scard::after{content:"";position:absolute;left:0;top:0;right:0;height:5px;background:linear-gradient(90deg,var(--teal),var(--gold))}
-.scard .num{position:absolute;top:6px;right:14px;font-family:var(--display);font-size:5.2rem;font-weight:800;color:#eaf1f7;line-height:1.2}
-.scard .ic{position:relative;width:56px;height:56px;border-radius:16px;display:grid;place-items:center;background:var(--navy);color:var(--gold)}
-.scard .t{position:relative;font-family:var(--display);font-size:.72rem;font-weight:800;letter-spacing:.16em;color:var(--teal-d)}
-.scard h3{position:relative;font-size:1.25rem}
-.scard .q{font-weight:700;color:#d9442f}
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.scard{position:relative;background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:28px 24px;box-shadow:var(--shadow-sm);overflow:hidden;display:flex;flex-direction:column;gap:12px;transition:border-color .2s,transform .2s}
+.scard:hover{border-color:var(--violet);transform:translateY(-4px)}
+.scard .num{position:absolute;top:-18px;right:8px;font-size:5.5rem;font-weight:900;color:#f0ecfb;line-height:1.3}
+.scard .ic{position:relative;width:54px;height:54px;border-radius:16px;display:grid;place-items:center;font-size:1.6rem;background:linear-gradient(135deg,var(--violet),var(--indigo-2));box-shadow:0 10px 24px -10px rgba(109,75,255,.6)}
+.scard .tag{position:relative;font-size:.72rem;font-weight:800;letter-spacing:.12em;color:var(--violet)}
+.scard h3{position:relative;font-size:1.2rem}
+.scard .q{font-weight:700;color:var(--amber)}
 .scard b{color:var(--ink)}
 
 /* audience */
-.aud-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
-.aud{display:flex;gap:16px;align-items:flex-start;background:#fff;border:1px solid var(--line);border-radius:18px;padding:20px 18px}
-.aud .ai{flex:none;width:46px;height:46px;border-radius:13px;display:grid;place-items:center;background:var(--mint);color:var(--teal-d)}
-.aud h3{font-size:1.02rem;margin-bottom:4px} .aud p{font-size:.9rem;line-height:1.6}
-.aud.no{background:#fff5f3;border-color:#ffd6cf} .aud.no .ai{background:#ffe3de;color:#d9442f}
+.aud-grid{display:flex;flex-wrap:wrap;justify-content:center;gap:16px}
+.aud{flex:0 0 calc((100% - 32px)/3);max-width:calc((100% - 32px)/3);border-radius:18px;padding:24px 20px 22px;text-align:center;background:linear-gradient(180deg,rgba(255,255,255,.03),rgba(255,215,120,.10));border:1px solid rgba(255,215,120,.45);display:flex;flex-direction:column;align-items:center;gap:10px;transition:transform .2s,border-color .2s}
+.aud:hover{transform:translateY(-4px);border-color:var(--sun)}
+.aud-ic{width:72px;height:72px;border-radius:50%;display:grid;place-items:center;font-size:2.1rem;background:radial-gradient(circle,rgba(255,215,120,.25),rgba(255,215,120,.05));border:1px solid rgba(255,215,120,.35)}
+.aud h3{color:var(--sun);font-size:1.1rem} .aud p{color:#e5dffb;font-size:.92rem}
+
+/* gifts */
+.offer{max-width:720px;margin:0 auto;background:#fff;border:2px solid rgba(109,75,255,.4);border-radius:24px;padding:32px 28px;box-shadow:var(--shadow)}
+.offer h3{text-align:center;font-size:1.3rem;margin-bottom:14px}
+.stack{list-style:none}
+.stack li{padding:12px 0;border-bottom:1px dashed var(--line);font-weight:600;color:var(--ink)}
+.stack .ic{margin-right:8px}
+.final{margin-top:18px;text-align:center;background:#fff6ec;border:1px dashed rgba(255,122,0,.5);border-radius:16px;padding:18px}
+.final .big{font-size:clamp(2.2rem,8vw,3rem);font-weight:900;color:var(--amber);line-height:1.2}
 
 /* faq */
 .faq{max-width:820px;margin:0 auto;display:flex;flex-direction:column;gap:12px}
 .faq details{background:#fff;border:1px solid var(--line);border-radius:14px;padding:2px 20px}
-.faq details[open]{border-color:var(--teal)}
-.faq summary{list-style:none;cursor:pointer;padding:17px 0;font-family:var(--display);font-weight:700;font-size:1.05rem;color:var(--ink);display:flex;justify-content:space-between;align-items:center;gap:14px}
+.faq details[open]{border-color:var(--violet)}
+.faq summary{list-style:none;cursor:pointer;padding:17px 0;font-weight:700;color:var(--ink);display:flex;justify-content:space-between;align-items:center;gap:14px}
 .faq summary::-webkit-details-marker{display:none}
-.faq summary::after{content:"+";color:var(--teal-d);font-size:1.6rem;font-weight:600;transition:transform .2s}
+.faq summary::after{content:"+";color:var(--violet);font-size:1.5rem;font-weight:700;transition:transform .2s}
 .faq details[open] summary::after{transform:rotate(45deg)}
-.faq .a{padding:0 0 18px}
+.faq .a{padding:0 0 18px;color:var(--sub)}
 
 /* host */
-.mentor{display:grid;grid-template-columns:.8fr 1.2fr;gap:44px;align-items:center;max-width:1000px;margin:0 auto}
-.mphoto{position:relative;border-radius:24px;overflow:hidden;aspect-ratio:4/5;background:var(--navy-2)}
-.mphoto img{width:100%;height:100%;object-fit:cover;object-position:50% 20%}
-.mphoto::after{content:"";position:absolute;left:0;right:0;bottom:0;height:8px;background:linear-gradient(90deg,var(--teal),var(--gold))}
-.mentor .role{color:var(--teal-d);font-family:var(--display);font-weight:700;margin:4px 0 14px}
+.mentor{display:grid;grid-template-columns:.85fr 1.15fr;gap:38px;align-items:center;max-width:1000px;margin:0 auto}
+.mentor-photo{border-radius:22px;overflow:hidden;aspect-ratio:4/5;border:1px solid rgba(109,75,255,.3);background:var(--indigo-2)}
+.mentor-photo img{width:100%;height:100%;object-fit:cover;object-position:50% 20%}
+.mentor .title{color:var(--violet);font-weight:700;margin:6px 0 14px}
 .mentor p{margin-bottom:12px}
-.mlist{display:grid;gap:8px;margin:14px 0}
-.mlist li{padding-left:28px;position:relative;color:var(--ink)}
-.mlist li::before{content:"";position:absolute;left:0;top:.5em;width:16px;height:16px;border-radius:50%;background:var(--teal) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M4.5 8.4l2.3 2.3 4.7-5' fill='none' stroke='white' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/100% no-repeat}
-.quote{border-left:4px solid var(--gold);padding-left:14px;font-weight:600;color:var(--ink)}
+.mlist{list-style:none;display:grid;gap:8px;margin:14px 0}
+.mlist li{padding-left:26px;position:relative;color:var(--ink)}
+.mlist li::before{content:"✓";position:absolute;left:0;color:var(--green);font-weight:900}
+.journey{border-left:4px solid var(--amber);padding-left:14px;font-weight:600;color:var(--ink)}
 .ph{background:#fff1cf;color:#7a4a00;padding:0 6px;border-radius:4px;font-weight:600}
 
-/* final */
-.final{text-align:center}
-.final .big{font-family:var(--display);font-size:clamp(1.4rem,4vw,2.1rem);font-weight:800;color:#fff;line-height:1.4;max-width:820px;margin:0 auto 10px}
-.final .big em{font-style:normal;color:var(--gold)}
-footer{background:#07182d;color:#8aa3c0;text-align:center;padding:36px 0 110px;font-size:.84rem}
-footer .fb{font-family:var(--display);font-weight:800;color:#fff;font-size:1.1rem} footer .fb b{color:var(--gold)}
-footer .d{max-width:760px;margin:14px auto 0}
+/* final cta */
+.final-cta{background:radial-gradient(700px 400px at 50% 0%,rgba(109,75,255,.12),transparent 60%),var(--bg)}
+.final-hook{max-width:820px;margin:0 auto 30px;text-align:center;display:flex;flex-direction:column;gap:14px;align-items:center}
+.final-hook .big{font-size:clamp(1.3rem,3.8vw,1.9rem);font-weight:900;color:var(--ink);line-height:1.4}
+footer{background:var(--bg-dark);color:#b9b2d9;text-align:center;padding:36px 0 110px;font-size:.84rem}
+footer .fb{font-weight:800;color:#fff;font-size:1.1rem} footer .fb b{color:var(--amber-2)}
+footer .disc{max-width:760px;margin:14px auto 0;color:#9a93bd}
 
 /* modal */
 .modal{position:fixed;inset:0;z-index:100;display:grid;place-items:center;padding:16px}
 .modal[hidden]{display:none}
-.modal-bg{position:absolute;inset:0;background:rgba(7,24,45,.8);backdrop-filter:blur(4px)}
-.modal-box{position:relative;width:100%;max-width:540px;max-height:calc(100dvh - 32px);overflow:auto}
-.mclose{position:absolute;top:10px;right:12px;z-index:2;width:36px;height:36px;border-radius:50%;border:0;background:var(--cloud);font-size:1.4rem;cursor:pointer;color:var(--ink)}
-.price-line{font-weight:700;color:var(--ink);margin-bottom:4px;padding-right:30px} .price-line .free{color:var(--teal-d);font-weight:800}
+.modal-bg{position:absolute;inset:0;background:rgba(20,11,51,.78);backdrop-filter:blur(4px)}
+.modal-box{position:relative;width:100%;max-width:540px;max-height:calc(100dvh - 32px);overflow:auto;border-radius:22px}
+.mclose{position:absolute;top:10px;right:12px;z-index:2;width:36px;height:36px;border-radius:50%;border:0;background:var(--bg2);font-size:1.4rem;cursor:pointer;color:var(--ink)}
+.price-line{color:var(--ink);font-weight:700;margin-bottom:4px;padding-right:30px} .price-line .free{color:var(--green);font-weight:900}
 .steps-bar{display:flex;gap:8px;margin:14px 0 16px}
-.steps-bar span{flex:1;text-align:center;font-size:.8rem;font-weight:700;padding:8px;border-radius:30px;background:var(--cloud);color:var(--sub);border:1px solid var(--line)}
-.steps-bar span.on{background:var(--navy);color:#fff;border-color:var(--navy)}
-.fitbox{background:var(--cloud);border:1px dashed var(--line);border-radius:12px;padding:12px 14px;font-size:.85rem;line-height:1.6;color:var(--ink);margin-bottom:14px}
+.steps-bar span{flex:1;text-align:center;font-size:.8rem;font-weight:700;padding:8px;border-radius:30px;background:var(--surface2);color:var(--muted);border:1px solid var(--line)}
+.steps-bar span.on{background:var(--violet);color:#fff;border-color:var(--violet)}
 .lbl{display:block;font-weight:700;font-size:.9rem;color:var(--ink);margin:4px 0 6px}
-.field{width:100%;padding:14px 16px;margin-bottom:12px;border:1.5px solid var(--line);border-radius:12px;font:inherit;font-size:1rem;background:var(--cloud);color:var(--ink)}
-.field:focus{outline:none;border-color:var(--teal);background:#fff}
-.field.bad{border-color:var(--coral)}
-.modal .btn,.modal .cta{width:100%}
-.note-box{font-size:.85rem;font-weight:600;line-height:1.5;border-radius:10px;padding:10px 12px;margin:-4px 0 12px}
-.note-box.soft{background:#fff7e0;color:#7a5200}.note-box.stop{background:#fff1ef;color:#a3281a}
-.pledge{display:flex;gap:10px;align-items:flex-start;background:var(--mint);border:1.5px solid #9fdcd3;border-radius:12px;padding:12px 14px;margin:6px 0 14px;font-size:.9rem;font-weight:700;line-height:1.5;cursor:pointer;color:var(--ink)}
-.pledge input{margin-top:4px;width:20px;height:20px;flex:0 0 20px;accent-color:var(--teal-d)}
-.back{display:block;margin:12px auto 0;background:none;border:0;color:var(--teal-d);font:inherit;font-weight:700;cursor:pointer}
-.err{color:#c0392b;font-size:.85rem;font-weight:600;margin:-4px 0 10px}
+.field{width:100%;padding:14px 16px;margin-bottom:12px;border:1.5px solid var(--line);border-radius:12px;font:inherit;font-size:1rem;background:var(--surface2);color:var(--ink)}
+.field:focus{outline:none;border-color:var(--violet);background:#fff}
+.field.bad{border-color:var(--red)}
+.modal .btn,.modal .gbtn{width:100%}
+.back{display:block;margin:12px auto 0;background:none;border:0;color:var(--violet);font:inherit;font-weight:700;cursor:pointer}
 .form-note{font-size:.78rem;margin-top:12px;text-align:center}
+.err{color:var(--red);font-size:.85rem;font-weight:600;margin:-4px 0 10px}
 
-@media(max-width:900px){.aud-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:900px){.aud{flex-basis:calc((100% - 16px)/2);max-width:calc((100% - 16px)/2)}}
 @media(max-width:760px){
-  section{padding-block:52px}
-  .hero-grid,.grid3,.mentor,.aud-grid{grid-template-columns:1fr}
-  .stage{min-height:0;order:-1;padding-top:30px}.stage img{max-height:360px}
-  .mentor{text-align:center}.mphoto{max-width:320px;margin:0 auto}.mlist,.quote{text-align:left}
+  section{padding-block:48px}
+  .hero-grid,.grid-3,.ba-grid,.mentor,.chal,.h2list{grid-template-columns:1fr}
+  .herophoto{order:-1}.herophoto img{max-height:380px}
+  .aud{flex-basis:100%;max-width:100%}
+  .mentor{text-align:center}.mentor-photo{max-width:320px;margin:0 auto}.mlist{text-align:left}.journey{text-align:left}
   .sticky .sinfo{display:none}.sticky .btn{width:100%;justify-content:center}
-  .game{padding:26px 16px}
+  .tiles{grid-template-columns:1fr 1fr}
 }
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.tag::before{animation:none}.lock,.cta,.btn{transition:none}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.gbtn::after,.btn::after,.topbar .dot{animation:none}.scard,.aud{transition:none}}
+
+.fitbox{background:var(--surface2);border:1px dashed var(--line);border-radius:12px;padding:12px 14px;font-size:.85rem;line-height:1.6;color:var(--ink);margin-bottom:14px}
+.note-box{font-size:.85rem;font-weight:600;line-height:1.5;border-radius:10px;padding:10px 12px;margin:-4px 0 12px}
+.note-box.soft{background:#fff7e0;color:#7a5200}.note-box.stop{background:var(--red-soft);color:#9b1c20}
+.pledge{display:flex;gap:10px;align-items:flex-start;background:#f3efff;border:1.5px solid #c9bcff;border-radius:12px;padding:12px 14px;margin:6px 0 14px;font-size:.9rem;font-weight:700;line-height:1.5;cursor:pointer;color:var(--ink)}
+.pledge input{margin-top:4px;width:20px;height:20px;flex:0 0 20px;accent-color:var(--violet)}
+.band{background:linear-gradient(120deg,#2b1a75,#6d4bff 60%,#c2185b);color:#fff;border-radius:26px;padding:38px 28px;text-align:center;box-shadow:var(--shadow)}
+.band h2{color:#fff;font-size:clamp(1.4rem,4vw,2.2rem)} .band h2 .y{color:#ffd778}
+.band p{color:#efe9ff;margin-top:10px;font-weight:600}
+.trust{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:18px}
+.trust span{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.3);border-radius:30px;padding:6px 14px;font-weight:700;font-size:.85rem;color:#fff}
 </style>
 </head>
 <body>
 
 <div class="nav" id="nav">
   <div class="brand">Brain <b>Potential</b> Masterclass</div>
-  <a href="#register" class="btn" data-open>FREE Register →</a>
+  <a href="#register" class="btn" data-open><span class="livetag sm">● LIVE</span>FREE Register →</a>
 </div>
 
-<div class="topbar"><b class="js-seats">Limited Seats</b> &nbsp;•&nbsp; FREE Live Masterclass &nbsp;•&nbsp; <b class="js-date">[తేదీ]</b> &nbsp;•&nbsp; <span class="js-time">[టైమ్]</span> &nbsp;•&nbsp; <span class="js-platform">Zoom</span> · Telugu</div>
+<div class="topbar"><span class="dot">●</span> 🔥 <b class="js-seats">Limited Seats</b> &nbsp;•&nbsp; FREE LIVE Masterclass &nbsp;•&nbsp; <b class="js-date">[తేదీ]</b> &nbsp;•&nbsp; <span class="js-time">[టైమ్]</span> &nbsp;•&nbsp; 90 నిమిషాలు &nbsp;•&nbsp; <span class="js-platform">Zoom</span> · Telugu</div>
 
 <!-- HERO -->
-<header class="hero">
-  <svg class="net" viewBox="0 0 1200 700" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
-    <g stroke="#4fe0d0" stroke-opacity=".35" stroke-width="1.2" fill="none">
-      <path d="M60 120L210 60L340 150L470 70L620 130L760 50L900 140L1050 70L1150 150"/>
-      <path d="M210 60L190 230L340 150L400 300L470 70L520 240L620 130L700 290L760 50L830 230L900 140L980 300L1050 70L1100 250"/>
-      <path d="M190 230L400 300L520 240L700 290L830 230L980 300L1100 250"/>
-      <path d="M90 420L190 230M400 300L330 470L520 240M330 470L560 520L700 290M560 520L760 450L830 230M760 450L960 520L980 300M960 520L1130 430L1100 250"/>
-      <path d="M90 420L330 470L560 520L760 450L960 520L1130 430"/>
-    </g>
-    <g fill="#4fe0d0" fill-opacity=".8">
-      <circle cx="60" cy="120" r="4"/><circle cx="210" cy="60" r="5"/><circle cx="340" cy="150" r="4"/><circle cx="470" cy="70" r="5"/><circle cx="620" cy="130" r="4"/><circle cx="760" cy="50" r="5"/><circle cx="900" cy="140" r="4"/><circle cx="1050" cy="70" r="5"/><circle cx="1150" cy="150" r="4"/>
-      <circle cx="190" cy="230" r="5"/><circle cx="400" cy="300" r="5"/><circle cx="520" cy="240" r="4"/><circle cx="700" cy="290" r="5"/><circle cx="830" cy="230" r="4"/><circle cx="980" cy="300" r="5"/><circle cx="1100" cy="250" r="4"/>
-      <circle cx="90" cy="420" r="4"/><circle cx="330" cy="470" r="5"/><circle cx="560" cy="520" r="4"/><circle cx="760" cy="450" r="5"/><circle cx="960" cy="520" r="4"/><circle cx="1130" cy="430" r="5"/>
-    </g>
-    <g fill="#ffb41f"><circle cx="470" cy="70" r="7"/><circle cx="830" cy="230" r="7"/><circle cx="330" cy="470" r="7"/></g>
-  </svg>
+<header class="hero dark">
   <div class="wrap">
     <div class="hero-head">
-      <div class="badge"><span class="l1">UNLOCK YOUR CHILD'S BRAIN POTENTIAL</span><span class="l2">EXCLUSIVE MASTERCLASS FOR TELUGU PARENTS</span></div>
-      <h1>మీ పిల్లలు చదివింది మర్చిపోతున్నారా? <em>Memory Champion లా నేర్చుకునే 3 Secrets</em> తెలుసుకోండి.</h1>
-      <p class="sub">90 నిమిషాల Free Live Masterclass: <b>ఇంట్లో Learning Environment, రోజువారీ Habits, Academic + Memory Techniques</b>. Mobile, Junk Food, Concentration సమస్యలకు <b>Simple Telugu లో</b> Practical Solutions చూపిస్తాను.</p>
-      <div class="pills"><span class="solid">100% Practical · Live Demo</span><span>Tuitions మార్చాల్సిన అవసరం లేదు</span><span>Technical Knowledge అవసరం లేదు</span></div>
+      <div class="opb"><span class="l1">UNLOCK YOUR CHILD'S BRAIN POTENTIAL</span><span class="l2">EXCLUSIVE MASTERCLASS FOR TELUGU PARENTS</span></div>
+      <h1>మీ పిల్లల్ని <span class="gold">Memory Champion</span> లా తయారుచేసే 3 Secrets</h1>
+      <p style="margin:0 auto 12px;max-width:760px;font-weight:900;color:#ffc24a;font-size:clamp(1.05rem,3.2vw,1.4rem);line-height:1.4">చదివింది మర్చిపోకుండా · Focus తో · Confidence తో: ఈ రోజే ఇంట్లో మొదలుపెట్టండి.</p>
+      <p class="sub">ఈ 90 నిమిషాల Free Masterclass లో — <b>ఇంట్లో Learning Environment, రోజువారీ Habits, Academic + Memory Techniques</b> — Mobile, Junk Food, Concentration సమస్యలకు <b>Simple Telugu లో</b> Practical Solutions చూపిస్తాను.</p>
+      <div class="skill-pills"><span>✅ Tuitions మార్చాల్సిన అవసరం లేదు</span><span>✅ ఇంట్లోనే మొదలుపెట్టవచ్చు</span><span>✅ Technical Knowledge అవసరం లేదు</span></div>
     </div>
     <div class="hero-grid">
-      <div class="stage"><span class="chip">LIVE · TELUGU · FREE</span><img src="host-cutout.png" width="535" height="813" fetchpriority="high" alt="Masterclass host in a maroon blazer"></div>
+      <div class="herophoto"><img src="host-cutout.png" width="535" height="813" fetchpriority="high" alt="Masterclass host in a maroon blazer"></div>
       <div class="card rc">
-        <div class="join">FREE 90-నిమిషాల LIVE Masterclass: మీ పిల్లల Brain Potential ని Unlock చేసే 3 Secrets</div>
+        <div class="join">FREE 90-నిమిషాల LIVE Masterclass: మీ పిల్లల Memory, Focus, Confidence కోసం 3 Secrets</div>
         <div class="cdrow" id="cd" hidden><div class="cdl">Masterclass మొదలవడానికి</div><div class="cdn"><div><b id="cd-d">00</b><small>రోజులు</small></div><div><b id="cd-h">00</b><small>గంటలు</small></div><div><b id="cd-m">00</b><small>నిమిషాలు</small></div><div><b id="cd-s">00</b><small>సెకన్లు</small></div></div></div>
         <div class="tiles">
           <div class="tile"><span class="ti"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M16 3v4M8 3v4M3 10h18"/></svg></span><div><small>Date</small><b class="js-date">[తేదీ]</b></div></div>
           <div class="tile"><span class="ti"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><div><small>Time</small><b class="js-time">[టైమ్]</b></div></div>
           <div class="tile"><span class="ti"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></svg></span><div><small>Language</small><b>Telugu</b></div></div>
-          <div class="tile"><span class="ti"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 21v-2a4 4 0 0 0-4-4H7a4 4 0 0 0-4 4v2"/><circle cx="10" cy="7" r="4"/><path d="M21 21v-2a4 4 0 0 0-3-3.9M16 3.1a4 4 0 0 1 0 7.8"/></svg></span><div><small>Seats</small><b class="js-seats">Limited Seats</b></div></div>
+          <div class="tile"><span class="ti"><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><rect x="2" y="6" width="14" height="12" rx="2"/><path d="M17 10l5-3v10l-5-3z"/></svg></span><div><small>Live</small><b>On <span class="js-platform">Zoom</span></b></div></div>
         </div>
-        <a href="#register" class="cta" data-open><span class="tag">LIMITED SEATS</span><b>YES! నా Seat Hold చేయండి →</b><small>పూర్తిగా FREE · ఒక్క రూపాయి కూడా లేదు</small></a>
-        <p class="incl">Includes <mark>90-min LIVE Masterclass</mark> <mark>Live Memory Demo</mark> <mark>Q&amp;A</mark></p>
+        <a href="#register" class="gbtn" data-open><span class="livetag">● ATTEND LIVE</span><b>YES! నా Free Seat Book చేయండి →</b><small>పూర్తిగా FREE · ఒక్క రూపాయి కూడా లేదు</small></a>
+        <p class="incl">Includes <mark>90-min LIVE Masterclass</mark> + <mark>3 Free Gifts</mark></p>
       </div>
     </div>
-    <p class="disc">Memory Champion అనేది ఒక లక్ష్యం, Guarantee కాదు. Results ప్రతి పిల్ల Practice, Effort, Time మీద ఆధారపడతాయి.</p>
+    <div class="h2benefits">
+      <p class="quote">పిల్లల Memory ఒక Skill — Train చేస్తే పెరుగుతుంది.</p>
+      <p class="h2t">ఈ FREE Masterclass లో నేర్చుకోండి:</p>
+      <ul class="h2list">
+        <li>✅ ఇంట్లో Focus పెంచే <b>Learning Environment</b> ఎలా Set చేయాలి</li>
+        <li>✅ Mobile, Junk Food నుండి దూరం చేసే <b>Daily Habits</b></li>
+        <li>✅ Ratta కాకుండా <b>వేగంగా గుర్తుపెట్టుకునే Memory Techniques</b></li>
+        <li>✅ Confidence, Recognition, Memory Champion దిశగా <b>మొదటి అడుగులు</b></li>
+      </ul>
+    </div>
+    <p class="hero-disc">Memory Champion అనేది ఒక లక్ష్యం, Guarantee కాదు. Results ప్రతి పిల్ల Practice, Effort, Time మీద ఆధారపడతాయి.</p>
   </div>
 </header>
 
-<!-- REAL TALK -->
+<!-- PAIN -->
 <section>
   <div class="wrap">
-    <div class="sec-head"><span class="kicker">Real Talk</span><h2>మీ పిల్లలు కష్టపడి చదువుతారు. <span class="hl">అయినా పరీక్షలో గుర్తురావట్లేదా?</span></h2></div>
-    <div class="verdict"><p>Problem మీ పిల్ల తెలివితేటలు కాదు. వాళ్ళ కష్టం కూడా కాదు.</p>Problem <span class="tl">నేర్చుకునే పద్ధతి, ఇంటి వాతావరణం, రోజువారీ అలవాట్లు</span>. Memory ఒక Skill, సరైన Technique తో Train చేయవచ్చు.</div>
-    <div class="pains"><span>చదివింది మర్చిపోవడం</span><span>Concentration లేకపోవడం</span><span>నెమ్మదిగా గుర్తుపెట్టుకోవడం</span><span>Confidence లేకపోవడం</span><span>Mobile Addiction</span><span>Junk Food అలవాటు</span></div>
+    <div class="sec-head"><span class="eyebrow">😓 Real Talk</span><h2>మీ పిల్లలు కష్టపడి చదువుతారు. <span class="gold">అయినా పరీక్షలో గుర్తురావట్లేదా?</span></h2></div>
+    <div class="verdict"><p>Problem మీ పిల్ల తెలివితేటలు కాదు. వాళ్ళ కష్టం కూడా కాదు.</p>Problem <span class="u-gold">నేర్చుకునే పద్ధతి, ఇంటి వాతావరణం, రోజువారీ అలవాట్లు</span>. Memory ఒక Skill — సరైన Technique తో Train చేయవచ్చు.</div>
   </div>
 </section>
 
-<!-- MEMORY CHALLENGE -->
-<section class="mint" style="padding-block:56px">
+<!-- CHALLENGES -->
+<section class="dark">
   <div class="wrap">
-    <div class="game" id="game">
-      <span class="kicker">Try It Now</span>
-      <h2 style="margin-top:10px">మీ Memory ని 8 సెకన్లలో Test చేసుకోండి</h2>
-      <p class="lead" id="g-lead">8 చిత్రాలు 8 సెకన్లు మాత్రమే కనిపిస్తాయి. తర్వాత ఏవి చూశారో గుర్తుపట్టండి. Ratta లేకుండా.</p>
-      <div class="timer" id="g-timer" hidden><i></i></div>
-      <div class="gstatus" id="g-status" aria-live="polite"></div>
-      <div class="board" id="g-board"></div>
-      <div id="g-result" hidden>
-        <div class="gscore"><span id="g-n">0</span><small> / 8</small></div>
-        <p id="g-msg" style="margin:8px auto 18px;max-width:520px"></p>
-      </div>
-      <div style="display:flex;gap:12px;justify-content:center;flex-wrap:wrap">
-        <button type="button" class="btn" id="g-start">Start చేయండి →</button>
-        <button type="button" class="btn" id="g-check" hidden>Check చేయండి</button>
-        <button type="button" class="gbtn2" id="g-again" hidden>మళ్ళీ ప్రయత్నించండి</button>
-        <a href="#register" class="cta" id="g-cta" data-open hidden style="padding:14px 28px"><b>Memory Techniques Live లో నేర్చుకుంటా →</b></a>
-      </div>
+    <div class="sec-head"><span class="eyebrow">😟 Be Honest</span><h2>Do These <span class="gold">Sound Familiar?</span></h2><p>మీ ఇంట్లో జరుగుతున్నవాటిని Tick చేయండి 👇</p></div>
+    <ul class="chal" id="chal"></ul>
+    <div class="notalone">
+      <p class="cnt" id="chal-count" hidden></p>
+      <p class="lead1">If you ticked even one of the boxes,</p>
+      <p class="big">YOU'RE NOT ALONE.</p>
+      <p class="lead2">ఈ Masterclass సరిగ్గా <b>ఈ Challenges ని Fix చేయడానికే</b> Design చేశాం.</p>
+      <div class="cta-wrap" style="margin-top:16px"><a href="#register" class="gbtn" data-open><span class="livetag">● ATTEND LIVE</span><b>నా Free Seat Book చేయండి →</b><small>పూర్తిగా FREE · 90 నిమిషాలు · Live</small></a></div>
     </div>
   </div>
 </section>
 
-<!-- LOCKED -->
-<section class="navy">
+<!-- BENEFITS -->
+<section class="alt">
   <div class="wrap">
-    <div class="sec-head"><span class="kicker">Locked Surprises</span><h2>ఈ 90 నిమిషాల్లో మీరు <span class="hl">ఏం చూడబోతున్నారు?</span></h2><p>అన్నీ ఇప్పుడే చెప్పను. ఈ 3 మాత్రం Live లో మాత్రమే.</p></div>
-    <div class="grid3">
-      <div class="lock"><div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg></div><h3>ఇంట్లో ఒక్క చిన్న మార్పు</h3><p>మీరు ఈ రోజే చేయగలిగే ఒక చిన్న మార్పు, పిల్లల Focus కి సహాయం చేస్తుంది. అదేంటో Live లో.</p></div>
-      <div class="lock"><div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg></div><h3>ఒక్క Daily Habit</h3><p>Mobile గొడవ లేకుండా, పిల్లలే ఇష్టపడి మొదలుపెట్టే ఒక అలవాటు. ఎలాగో Live లో చూపిస్తాను.</p></div>
-      <div class="lock"><div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg></div><h3>Live Memory Demo</h3><p>Ratta లేకుండా గుర్తుపెట్టుకునే Technique ని మీ కళ్ళ ముందే Live లో Demo చేస్తాను.</p></div>
+    <div class="sec-head"><span class="eyebrow">🎯 What You Get</span><h2>ఈ Masterclass మీకు <span class="gold">ఏమి అందిస్తుంది?</span></h2><p>మీ పిల్లల భవిష్యత్తు కోసం ఒక Clear, Practical Path.</p></div>
+    <div class="bens">
+      <div class="ben"><div class="bi">🧠</div><h3>మెరుగైన Memory</h3><p>చదివింది గుర్తుపెట్టుకునే Techniques.</p></div>
+      <div class="ben"><div class="bi">⚡</div><h3>వేగంగా Learning</h3><p>తక్కువ Time లో ఎక్కువ నేర్చుకునే పద్ధతి.</p></div>
+      <div class="ben"><div class="bi">💪</div><h3>Confidence</h3><p>Class లో, Stage మీద చెప్పగలిగే ధైర్యం.</p></div>
+      <div class="ben"><div class="bi">🏆</div><h3>Recognition &amp; Achievement</h3><p>Teachers, Family ముందు గుర్తింపు తెచ్చుకునే అవకాశం.</p></div>
+      <div class="ben"><div class="bi">📵</div><h3>Mobile &amp; Junk Food Control</h3><p>గొడవ లేకుండా అలవాట్లు మార్చే Simple Steps.</p></div>
     </div>
-    <div class="cta-wrap"><a href="#register" class="cta" data-open><span class="tag">LIMITED SEATS</span><b>నా Seat Hold చేయండి: FREE →</b></a></div>
+  </div>
+</section>
+
+<!-- WHY DIFFERENT -->
+<section>
+  <div class="wrap">
+    <div class="sec-head"><span class="eyebrow">🧩 Why This Masterclass Is Different</span><h2>🔥 ఈ Masterclass <span class="gold">ఎందుకు Different?</span></h2></div>
+    <ul class="whybox">
+      <li class="x"><span>✕</span>Theory కాదు. Motivation Speech కాదు.</li>
+      <li class="ok"><span>✓</span>Telugu లో, Simple గా — Environment + Habits + Memory మూడూ కలిపి</li>
+      <li class="ok"><span>✓</span>ఈ రోజే ఇంట్లో Parents వాడగలిగే Practical Steps</li>
+      <li class="ok"><span>✓</span>Live Demo తో — Memory Techniques ఎలా పనిచేస్తాయో కళ్ళారా చూడండి</li>
+      <li class="ok"><span>✓</span>"Miracle" Promises కాదు — నిజాయితీగా, Practice తో వచ్చే Improvement</li>
+    </ul>
+    <p class="whyline">మీరు Information మాత్రమే తీసుకెళ్ళరు — <b>మీ పిల్లల కోసం ఇంట్లో అమలు చేసే ఒక Plan</b> తీసుకెళ్తారు.</p>
+    <div class="ba-grid">
+      <div class="ba bad"><div class="bh">ఇప్పుడు ఇంట్లో 📉</div><ul>
+        <li><span>😟</span>చదివింది గుర్తురావట్లేదు</li>
+        <li><span>😟</span>Concentration నిలవట్లేదు</li>
+        <li><span>😟</span>Mobile, Junk Food మీద రోజూ గొడవ</li>
+        <li><span>😟</span>Tuitions పెట్టినా Improvement తక్కువ</li>
+        <li><span>😟</span>Confidence లేదు</li>
+        <li><span>😟</span>ఏం చేయాలో Clarity లేదు</li></ul></div>
+      <div class="ba good"><div class="bh">Masterclass తర్వాత 📈</div><ul>
+        <li><span>🏆</span>Focus కి అనుకూలమైన ఇంటి వాతావరణం</li>
+        <li><span>🏆</span>మంచి Habits కి Simple Routine</li>
+        <li><span>🏆</span>వేగంగా గుర్తుపెట్టుకునే Techniques పరిచయం</li>
+        <li><span>🏆</span>పిల్లల్లో Confidence పెంచే మార్గం</li>
+        <li><span>🏆</span>Memory Champion దిశగా మొదటి అడుగులు</li>
+        <li><span>🏆</span>Parents కి స్పష్టమైన Plan</li></ul></div>
+    </div>
+    <div class="closers">
+      <p>💸 "రేపు చూద్దాం" అని ఇంకా Time Waste చేయకండి.</p>
+      <p class="strong">🔥 ఈ Free Masterclass లో Join అయ్యి — మీ పిల్లల Memory, Focus, Confidence కోసం 3 Secrets తెలుసుకోండి.</p>
+    </div>
+    <div class="cta-wrap"><a href="#register" class="gbtn" data-open><span class="livetag">● ATTEND LIVE</span><b>నా Free Seat Book చేయండి →</b></a></div>
   </div>
 </section>
 
 <!-- 3 SECRETS -->
-<section>
+<section class="alt">
   <div class="wrap">
-    <div class="sec-head"><span class="kicker">Masterclass Roadmap</span><h2>3 Secrets. <span class="hl">90 నిమిషాలు. Live.</span></h2><p>ప్రతి Secret ని ఈ రోజే ఇంట్లో మొదలుపెట్టవచ్చు. చివర్లో Live Q&amp;A.</p></div>
-    <div class="grid3">
-      <div class="scard"><span class="num">1</span><div class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-8 9 8v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg></div><span class="t">SECRET 1</span><h3>Learning Environment</h3>
+    <div class="sec-head"><span class="eyebrow">What You'll Learn</span><h2>ఈ Masterclass లో మీరు నేర్చుకునే <span class="gold">3 Secrets</span></h2><p>ప్రతి Secret ని ఈ రోజే ఇంట్లో మొదలుపెట్టవచ్చు.</p></div>
+    <div class="grid-3">
+      <div class="scard"><span class="num">1</span><div class="ic">🏡</div><span class="tag">SECRET #1</span><h3>Learning Environment</h3>
         <p class="q">Table, Light, Books అందరూ ఇస్తారు. కానీ Focus అయ్యే వాతావరణం?</p>
-        <p>Mobile, Noise, Routine: ఇంట్లో <b>Focus ని చంపేవి</b> కనిపెట్టి, చిన్న Study Corner ని "Focus Zone" గా ఎలా మార్చాలో.</p></div>
-      <div class="scard"><span class="num">2</span><div class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21v-9"/><path d="M12 12c0-4 3-7 8-7 0 5-3 8-8 8"/><path d="M12 15c0-3-2-5-6-5 0 4 2 6 6 6"/></svg></div><span class="t">SECRET 2</span><h3>Daily Habits</h3>
+        <p>Mobile, Noise, Routine — ఇంట్లో <b>Focus ని చంపేవి</b> కనిపెట్టి, చిన్న Study Corner ని "Focus Zone" గా ఎలా మార్చాలో.</p></div>
+      <div class="scard"><span class="num">2</span><div class="ic">🌱</div><span class="tag">SECRET #2</span><h3>Daily Habits</h3>
         <p class="q">"చదువుకో" అని రోజూ చెబుతున్నాం. చదువు ముందు, తర్వాత ఏం జరుగుతోంది?</p>
-        <p>నిద్ర, భోజనం, Screen Time, Revision: <b>Concentration, Memory కి సహాయం చేసే</b> రోజువారీ అలవాట్లు.</p></div>
-      <div class="scard"><span class="num">3</span><div class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9.5 3A3.5 3.5 0 0 0 6 6.5a3.5 3.5 0 0 0-2 6A3.5 3.5 0 0 0 6.5 18 3.5 3.5 0 0 0 12 19.5V4.5A2.5 2.5 0 0 0 9.5 3z"/><path d="M14.5 3A3.5 3.5 0 0 1 18 6.5a3.5 3.5 0 0 1 2 6 3.5 3.5 0 0 1-2.5 5.5 3.5 3.5 0 0 1-5.5 1.5"/></svg></div><span class="t">SECRET 3</span><h3>Academic + Memory Skills</h3>
+        <p>నిద్ర, భోజనం, Screen Time, Revision — <b>Concentration, Memory కి సహాయం చేసే</b> రోజువారీ అలవాట్లు.</p></div>
+      <div class="scard"><span class="num">3</span><div class="ic">🧠</div><span class="tag">SECRET #3</span><h3>Academic + Memory Skills</h3>
         <p class="q">బట్టీ కొడితే పాఠం గుర్తుండదు. నేర్చుకునే పద్ధతి మారిస్తే?</p>
-        <p>చిత్రాలు, కథలు, అనుబంధాలతో <b>వేగంగా గుర్తుపెట్టుకునే Techniques</b>, Live Demo తో.</p></div>
+        <p>చిత్రాలు, కథలు, అనుబంధాలతో <b>వేగంగా గుర్తుపెట్టుకునే Techniques</b> — Live Demo తో.</p></div>
     </div>
-    <div class="cta-wrap"><a href="#register" class="cta" data-open><span class="tag">LIMITED SEATS</span><b>నా Seat Hold చేయండి: FREE →</b></a></div>
+    <div class="cta-wrap"><a href="#register" class="gbtn" data-open><span class="livetag">● ATTEND LIVE</span><b>ఈ 3 Secrets నేర్చుకుంటా: FREE →</b></a></div>
   </div>
 </section>
 
 <!-- WHO FOR -->
-<section class="cloud">
+<section class="dark">
   <div class="wrap">
-    <div class="sec-head"><span class="kicker">Who Is This For</span><h2>ఈ Masterclass కి <span class="hl">ఎవరు Join అవ్వచ్చు?</span></h2></div>
+    <div class="sec-head"><span class="eyebrow">👑 Who Is This For?</span><h2>ఈ Masterclass కి <span class="gold">ఎవరు Attend అవ్వచ్చు?</span></h2></div>
     <div class="aud-grid">
-      <div class="aud"><span class="ai"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2z"/><path d="M4 19V5"/></svg></span><div><h3>Tuitions / Coaching పెట్టించే Parents</h3><p>ఖర్చు పెడుతున్నా ఆశించిన Improvement రావట్లేదని అనిపించే వాళ్ళు.</p></div></div>
-      <div class="aud"><span class="ai"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="6" r="3"/><path d="M9 21h6M10 21c0-5 1-6 2-9 1 3 2 4 2 9"/></svg></span><div><h3>Chess, Yoga, Activities కి పంపే Parents</h3><p>పిల్లల Future మీద దృష్టి ఉన్న, Focus &amp; Discipline కోరుకునే వాళ్ళు.</p></div></div>
-      <div class="aud"><span class="ai"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M4 4l16 16"/></svg></span><div><h3>Mobile Addiction తో ఇబ్బంది పడే Parents</h3><p>Mobile, Junk Food మీద రోజూ గొడవ పడుతున్న వాళ్ళు.</p></div></div>
-      <div class="aud"><span class="ai"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></svg></span><div><h3>Academic Performance పెంచాలనుకునే Parents</h3><p>మర్చిపోవడం, Concentration లేకపోవడం తగ్గించాలనుకునే వాళ్ళు.</p></div></div>
-      <div class="aud"><span class="ai"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 4h8v5a4 4 0 0 1-8 0z"/><path d="M8 6H4v1a4 4 0 0 0 4 4M16 6h4v1a4 4 0 0 1-4 4M12 13v4M8 21h8M10 17h4"/></svg></span><div><h3>Confidence &amp; Recognition కోరుకునే Parents</h3><p>తమ పిల్లలు Class లో, Stage మీద వెలగాలని కోరుకునే వాళ్ళు.</p></div></div>
-      <div class="aud no"><span class="ai"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9 9l6 6M15 9l-6 6"/></svg></span><div><h3>ఎవరి కోసం కాదు</h3><p>"ఒక్క రోజులో Topper" లాంటి Miracle Promises కోసం వెతికే వాళ్ళ కోసం కాదు.</p></div></div>
+      <div class="aud"><div class="aud-ic">📚</div><h3>Tuitions / Coaching పెట్టించే Parents</h3><p>ఖర్చు పెడుతున్నా ఆశించిన Improvement రావట్లేదని అనిపించే వాళ్ళు.</p></div>
+      <div class="aud"><div class="aud-ic">♟️</div><h3>Chess, Yoga, Activities కి పంపే Parents</h3><p>పిల్లల Future మీద దృష్టి ఉన్న, Focus &amp; Discipline కోరుకునే వాళ్ళు.</p></div>
+      <div class="aud"><div class="aud-ic">📵</div><h3>Mobile Addiction తో ఇబ్బంది పడే Parents</h3><p>Mobile, Junk Food మీద రోజూ గొడవ పడుతున్న వాళ్ళు.</p></div>
+      <div class="aud"><div class="aud-ic">🎯</div><h3>Academic Performance పెంచాలనుకునే Parents</h3><p>మర్చిపోవడం, Concentration లేకపోవడం తగ్గించాలనుకునే వాళ్ళు.</p></div>
+      <div class="aud"><div class="aud-ic">🚫</div><h3>ఎవరి కోసం కాదు</h3><p>"ఒక్క రోజులో Topper" లాంటి Miracle Promises కోసం వెతికే వాళ్ళ కోసం కాదు.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- CHAMPION BAND -->
+<section>
+  <div class="wrap">
+    <div class="band">
+      <h2>మీ పిల్లలు <span class="y">Class లో, Stage మీద, Family ముందు</span> గుర్తింపు తెచ్చుకునే రోజు.</h2>
+      <p>అది ఒక్క రోజులో రాదు. కానీ సరైన Environment, Habits, Memory Techniques తో ఈ రోజే మొదలవుతుంది.</p>
+      <div class="trust"><span>🧠 Better Memory</span><span>⚡ Faster Learning</span><span>💪 Confidence</span><span>🏆 Recognition</span></div>
+      <div class="cta-wrap" style="margin-top:24px"><a href="#register" class="gbtn" data-open><span class="livetag">● LIMITED SEATS</span><b>నా Seat Hold చేయండి: FREE →</b></a></div>
+    </div>
+  </div>
+</section>
+
+<!-- GIFTS -->
+<section class="alt">
+  <div class="wrap">
+    <div class="sec-head"><span class="eyebrow">🎁 Free Gifts</span><h2>Live గా Join అయితే <span class="gold">ఇవి Free</span></h2></div>
+    <div class="offer">
+      <h3>Parents Starter Kit</h3>
+      <ul class="stack">
+        <li><span class="ic">🎁</span>Gift #1: Focus Zone Setup Checklist — ఇంట్లో Study Corner ని సిద్ధం చేసే Checklist</li>
+        <li><span class="ic">🎁</span>Gift #2: Daily Habit Tracker — నిద్ర, భోజనం, Screen Time ని Track చేసే Sheet</li>
+        <li><span class="ic">🎁</span>Gift #3: 7-Day Memory Starter Practice — మొదటి వారం చేయాల్సిన Simple Exercises</li>
+      </ul>
+      <div class="final"><div class="big">FREE</div></div>
+      <div class="cta-wrap" style="margin-top:22px"><a href="#register" class="gbtn" data-open><span class="livetag">● ATTEND LIVE</span><b>నా Free Seat Book చేయండి →</b></a></div>
     </div>
   </div>
 </section>
@@ -368,54 +425,55 @@ footer .d{max-width:760px;margin:14px auto 0}
 <!-- FAQ -->
 <section>
   <div class="wrap">
-    <div class="sec-head"><span class="kicker">FAQ</span><h2>మీకు ఉండే <span class="hl">Questions</span></h2></div>
+    <div class="sec-head"><span class="eyebrow">❓ FAQ</span><h2>మీకు ఉండే <span class="gold">Questions</span></h2></div>
     <div class="faq">
       <details open><summary>ఇది నిజంగా Free నా?</summary><div class="a">అవును. ఒక్క రూపాయి కూడా లేదు. Card / UPI details అడగము.</div></details>
-      <details><summary>ఎందుకు Seats పరిమితం?</summary><div class="a"><span class="ph">[USER TO CONFIRM: Seat limit ఉంటే నిజమైన కారణం, ఉదా. Zoom capacity / Live Q&amp;A. లేకపోతే ఈ ప్రశ్న తీసేయండి.]</span></div></details>
-      <details><summary>ఎప్పుడు, ఎక్కడ జరుగుతుంది?</summary><div class="a"><b class="js-date">[తేదీ]</b>, <span class="js-time">[టైమ్]</span>, <span class="js-platform">Zoom</span> లో Live, Telugu లో. Register అయిన తర్వాత Joining link WhatsApp లో వస్తుంది.</div></details>
-      <details><summary>పిల్లలు రావాలా? ఏ తరగతి పిల్లల Parents కి?</summary><div class="a">ఇది Parents కోసం. <span class="ph">[USER TO CONFIRM: పిల్లల వయసు / తరగతి పరిధి, పిల్లలు కూర్చోవచ్చా]</span></div></details>
-      <details><summary>Recording ఇస్తారా?</summary><div class="a"><span class="ph">[USER TO CONFIRM: Recording ఇస్తారా లేదా]</span></div></details>
+      <details><summary>ఎవరు Attend అవ్వాలి? పిల్లలు రావాలా?</summary><div class="a">ఇది Parents కోసం. <span class="ph">[USER TO CONFIRM: పిల్లల వయసు / తరగతి పరిధి, పిల్లలు కూర్చోవచ్చా]</span></div></details>
       <details><summary>నా పిల్ల Memory Champion అవుతారా?</summary><div class="a">ఎవరూ Guarantee ఇవ్వలేరు. Memory ఒక Skill, Practice తో పెరుగుతుంది. ఈ Masterclass లో ఆ దిశగా సరైన మొదటి పద్ధతులు చూపిస్తాను.</div></details>
       <details><summary>Tuitions / Coaching మానేయాలా?</summary><div class="a">అవసరం లేదు. ఇంట్లో మీరు చేయగలిగే Environment, Habits, Memory Techniques గురించి చెబుతాను. ఇవి ఇప్పటి చదువుకి తోడుగా ఉంటాయి.</div></details>
-      <details><summary>చివర్లో ఏమైనా అమ్ముతారా?</summary><div class="a"><span class="ph">[USER TO CONFIRM: Masterclass చివర్లో ఏదైనా Program / Offer ఉంటే ఇక్కడ ముందే నిజాయితీగా చెప్పండి. లేకపోతే "లేదు, పూర్తిగా Education" అని రాయండి.]</span></div></details>
+      <details><summary>Recording ఇస్తారా? ఎక్కడ జరుగుతుంది?</summary><div class="a"><span class="ph">[USER TO CONFIRM: Zoom / Google Meet, Recording ఇస్తారా లేదా]</span> Register అయిన తర్వాత Joining link WhatsApp లో వస్తుంది.</div></details>
+      <details><summary>చివర్లో ఏమైనా అమ్ముతారా?</summary><div class="a"><span class="ph">[USER TO CONFIRM: Masterclass చివర్లో ఏదైనా Program / Offer ఉంటే ఇక్కడ నిజాయితీగా చెప్పండి. లేకపోతే "లేదు, పూర్తిగా Education" అని రాయండి.]</span></div></details>
     </div>
   </div>
 </section>
 
 <!-- HOST -->
-<section class="cloud">
+<section class="alt">
   <div class="wrap">
     <div class="mentor">
-      <div class="mphoto"><img src="host-hero.jpg" width="852" height="1280" loading="lazy" alt="Masterclass host in a blue blazer"></div>
+      <div class="mentor-photo"><img src="host-hero.jpg" width="852" height="1280" loading="lazy" alt="Masterclass host in a blue blazer"></div>
       <div>
-        <span class="kicker">Meet Your Host</span>
-        <h2 style="margin-top:12px" class="js-host">[YOUR NAME]</h2>
-        <div class="role">Memory Trainer · <span class="ph">[USER TO FILL: your title / academy name]</span></div>
+        <span class="eyebrow">👨‍💼 Meet Your Host</span>
+        <h2 style="margin-top:14px" class="js-host">[YOUR NAME]</h2>
+        <div class="title">Memory Trainer · <span class="ph">[USER TO FILL: your title / academy name]</span></div>
         <p>Telugu Parents కి Memory, Learning Skills నేర్పిస్తారు. ఈ Masterclass లో అవి Simple గా, మీ ఇంట్లో వాడుకునేలా చెబుతారు.</p>
         <ul class="mlist">
           <li><span class="ph">[USER TO FILL: years of experience]</span></li>
           <li><span class="ph">[USER TO FILL: number of students / parents trained]</span></li>
           <li><span class="ph">[USER TO FILL: awards, records, media or certifications you can prove]</span></li>
         </ul>
-        <p class="quote">“Memory అనేది పుట్టుకతో వచ్చే Talent కాదు, నేర్చుకోగలిగే Skill. ఈ Masterclass అదే చూపిస్తుంది.”</p>
+        <p class="journey">“Memory అనేది పుట్టుకతో వచ్చే Talent కాదు, నేర్చుకోగలిగే Skill. ఈ Masterclass అదే చూపిస్తుంది.”</p>
       </div>
     </div>
   </div>
 </section>
 
 <!-- FINAL CTA -->
-<section class="navy final" id="register">
+<section class="final-cta" id="register">
   <div class="wrap">
-    <p class="big">Seats పరిమితం. <em>మీ Seat ఇప్పుడే Hold చేయండి.</em></p>
-    <p>Seats నిండగానే Registration ఆగిపోవచ్చు. Free. Live.</p>
-    <div class="cta-wrap"><a href="#register" class="cta" data-open><span class="tag">LIMITED SEATS</span><b>YES! నా Seat Hold చేయండి →</b><small>పూర్తిగా FREE · 90 నిమిషాలు · Live</small></a></div>
+    <div class="final-hook">
+      <span class="eyebrow">🚀 మీ పిల్లల Future కోసం ఈ రోజే</span>
+      <p class="big">"తర్వాత చూద్దాం" అని ఇంకో సంవత్సరం వాయిదా వేయకండి. <span class="gold">మీ పిల్లల Memory, Focus, Confidence కోసం ఈ 3 Secrets తెలుసుకోండి.</span></p>
+      <p>90 నిమిషాలు. Free. Live. Telugu లో.</p>
+    </div>
+    <div class="cta-wrap"><a href="#register" class="gbtn" data-open><span class="livetag">● ATTEND LIVE</span><b>YES! నా Free Seat Book చేయండి →</b><small>పూర్తిగా FREE · 90 నిమిషాలు · Live</small></a></div>
   </div>
 </section>
 
 <footer>
   <div class="wrap">
     <div class="fb">Brain <b>Potential</b> Masterclass</div>
-    <p class="d">చూపిన Results typical కాదు, Guarantee కాదు. Individual Practice, Effort మీద ఆధారపడతాయి. ఇది Educational Masterclass.<br><br>© 2026 <span class="js-host">[YOUR NAME]</span>. All Rights Reserved.</p>
+    <p class="disc">చూపిన Results typical కాదు, Guarantee కాదు. Individual Practice, Effort మీద ఆధారపడతాయి. ఇది Educational Masterclass.<br><br>© 2026 <span class="js-host">[YOUR NAME]</span>. All Rights Reserved.</p>
   </div>
 </footer>
 
@@ -425,11 +483,11 @@ footer .d{max-width:760px;margin:14px auto 0}
   <div class="modal-box card">
     <button type="button" class="mclose" data-close aria-label="Close">×</button>
     <p class="price-line"><span class="free">FREE</span> · <span class="js-seats">Limited Seats</span> · 90 నిమిషాలు · <span class="js-platform">Zoom</span></p>
-    <p style="margin-bottom:4px;font-weight:600;color:var(--ink)"><span class="js-date">[తేదీ]</span> · <span class="js-time">[టైమ్]</span></p>
+    <p style="margin-bottom:4px;font-weight:600"><span class="js-date">[తేదీ]</span> · <span class="js-time">[టైమ్]</span></p>
     <div class="steps-bar"><span class="on" id="sb1">1. Quick Questions</span><span id="sb2">2. మీ Details</span></div>
     <form id="reg-form" novalidate>
       <div id="step1">
-        <div class="fitbox">✕ "ఒక్క రోజులో Topper" లాంటి Miracle Results కోసం వెతికే వాళ్ళకి కాదు.<br>✓ పిల్లల Memory, Focus, Confidence కోసం ఇంట్లో Practical Steps అమలు చేయాలనుకునే Parents కోసం.</div>
+        <div class="fitbox">🚫 "ఒక్క రోజులో Topper" లాంటి Miracle Results కోసం వెతికే వాళ్ళకి కాదు.<br>✅ పిల్లల Memory, Focus, Confidence కోసం ఇంట్లో Practical Steps అమలు చేయాలనుకునే Parents కోసం.</div>
         <label class="lbl" for="f-who">Q1. మీరు ఎవరు?</label>
         <select class="field" id="f-who"><option value="">Select చేయండి</option><option>తల్లి (Mother)</option><option>తండ్రి (Father)</option><option>ఇద్దరూ కలిసి వస్తాం</option><option>Guardian</option></select>
         <label class="lbl" for="f-class">Q2. మీ పిల్లలు ఏ తరగతిలో ఉన్నారు?</label>
@@ -439,7 +497,7 @@ footer .d{max-width:760px;margin:14px auto 0}
         <label class="lbl" for="f-live">Q4. ఆ రోజు, ఆ సమయానికి Live కి రాగలరా?</label>
         <select class="field" id="f-live"><option value="">Select చేయండి</option><option value="yes">అవును, Live కి వస్తాను</option><option value="part">కొంత సేపు మాత్రమే రాగలను</option></select>
         <label class="lbl" for="f-commit">Q5. నేర్చుకున్న Steps ని ఇంట్లో పిల్లలతో అమలు చేయడానికి మీరు ఎంత Committed?</label>
-        <select class="field" id="f-commit"><option value="">Select చేయండి</option><option value="yes">అవును, నేను 100% Committed</option><option value="maybe">బహుశా</option><option value="not_now">ఈసారి కాదు</option></select>
+        <select class="field" id="f-commit"><option value="">Select చేయండి</option><option value="yes">✅ అవును, నేను 100% Committed</option><option value="maybe">🤔 బహుశా</option><option value="not_now">❌ ఈసారి కాదు</option></select>
         <p class="note-box" id="commit-note" hidden></p>
         <p class="err" id="e1" hidden>అన్ని ప్రశ్నలకూ Select చేయండి.</p>
         <button type="button" class="btn" id="f-next">తర్వాత →</button>
@@ -454,17 +512,17 @@ footer .d{max-width:760px;margin:14px auto 0}
         <textarea class="field" id="f-ask" rows="2" placeholder="మీ ప్రశ్న"></textarea>
         <label class="pledge"><input type="checkbox" id="f-pledge"><span>నేను Live కి హాజరై, నేర్చుకున్న Steps ని ఇంట్లో అమలు చేస్తానని మాట ఇస్తున్నాను.</span></label>
         <p class="err" id="e2" hidden>పేరు, WhatsApp Number, ఊరు నింపి, ఈ మాట ఇవ్వండి.</p>
-        <a class="cta" id="f-submit" href="#register" target="_blank" rel="noopener">YES! WhatsApp లో Seat Confirm చేయండి →</a>
+        <a class="gbtn" id="f-submit" href="#register" target="_blank" rel="noopener">YES! WhatsApp లో Seat Confirm చేయండి →</a>
         <button type="button" class="back" id="f-back">← వెనక్కి</button>
       </div>
     </form>
-    <p class="form-note">మీ Number ని Masterclass updates కోసం మాత్రమే వాడతాం. బటన్ నొక్కగానే WhatsApp లో మీ వివరాలతో Message సిద్ధంగా ఉంటుంది, Send నొక్కండి.</p>
+    <p class="form-note">🔒 మీ Number ని Masterclass updates కోసం మాత్రమే వాడతాం. బటన్ నొక్కగానే WhatsApp లో మీ వివరాలతో Message సిద్ధంగా ఉంటుంది, Send నొక్కండి.</p>
   </div>
 </div>
 
 <div class="sticky" id="sbar">
   <span class="sinfo"><b class="js-date">[తేదీ]</b> · 90 Min · <b>FREE</b></span>
-  <a href="#register" class="btn" data-open>Seat Hold చేయండి →</a>
+  <a href="#register" class="btn" data-open><span class="livetag sm">● LIVE</span>Seat Hold చేయండి →</a>
 </div>
 
 <script>
@@ -477,7 +535,7 @@ const CONFIG = {
   whatsapp: "91XXXXXXXXXX",      // your WhatsApp number with country code, digits only
   seats: "",                     // a REAL seat limit, e.g. 100 shows "మొదటి 100 మందికే"; leave "" to show "Limited Seats"
   start: "",                     // e.g. "2026-12-20T11:00:00+05:30" shows the countdown; leave "" to hide it
-  webinar: "Unlock Your Child's Brain Potential Masterclass"
+  masterclass: "Unlock Your Child's Brain Potential Masterclass"
 };
 /* --------------------------- */
 const $ = (s, r=document) => r.querySelector(s), $$ = (s, r=document) => [...r.querySelectorAll(s)];
@@ -492,55 +550,7 @@ const nav = $("#nav"), sbar = $("#sbar");
 function onScroll(){ const y = scrollY > 520; nav.classList.toggle("show", y); sbar.classList.toggle("show", y); }
 addEventListener("scroll", onScroll, {passive:true}); onScroll();
 
-// ---- memory challenge ----
-const SEEN = ["🍎","🚗","🐘","⭐","🎈","📚","🌳","🏏"], EXTRA = ["🍌","🐱","⚽","🎵"];
-const board = $("#g-board"), st = $("#g-status"), timer = $("#g-timer");
-let phase = "idle", picked = new Set(), tmr = null;
-const shuffle = a => { a = a.slice(); for(let i=a.length-1;i>0;i--){ const j = Math.floor(Math.random()*(i+1)); [a[i],a[j]] = [a[j],a[i]]; } return a; };
-function show(ids){ ["g-start","g-check","g-again","g-cta"].forEach(i => $("#"+i).hidden = !ids.includes(i)); }
-function idle(){
-  phase = "idle"; clearTimeout(tmr); timer.hidden = true; $("#g-result").hidden = true; $("#g-lead").hidden = false;
-  board.innerHTML = SEEN.map(() => '<div class="cell q">?</div>').join(""); st.textContent = ""; show(["g-start"]);
-}
-function start(){
-  phase = "memorize"; $("#g-lead").hidden = true; $("#g-result").hidden = true; show([]);
-  board.innerHTML = shuffle(SEEN).map(e => '<div class="cell">'+e+'</div>').join("");
-  st.textContent = "బాగా గుర్తుపెట్టుకోండి...";
-  timer.hidden = false; const bar = $("#g-timer i");
-  bar.style.transition = "none"; bar.style.transform = "scaleX(1)"; void bar.offsetWidth;
-  bar.style.transition = "transform 8s linear"; bar.style.transform = "scaleX(0)";
-  tmr = setTimeout(recall, 8000);
-}
-function recall(){
-  phase = "recall"; picked = new Set(); timer.hidden = true;
-  st.textContent = "ఏ 8 చూశారో Tap చేయండి (0 / 8)";
-  board.innerHTML = shuffle(SEEN.concat(EXTRA)).map(e => '<button type="button" class="cell" data-e="'+e+'" aria-pressed="false">'+e+'</button>').join("");
-  show(["g-check"]);
-}
-board.addEventListener("click", ev => {
-  const b = ev.target.closest("button.cell"); if(!b || phase !== "recall") return;
-  const e = b.dataset.e;
-  if(picked.has(e)){ picked.delete(e); b.classList.remove("sel"); } else if(picked.size < 8){ picked.add(e); b.classList.add("sel"); }
-  b.setAttribute("aria-pressed", String(picked.has(e)));
-  st.textContent = "ఏ 8 చూశారో Tap చేయండి (" + picked.size + " / 8)";
-});
-function check(){
-  phase = "done"; let ok = 0;
-  $$("button.cell", board).forEach(b => {
-    const e = b.dataset.e, was = SEEN.includes(e), sel = picked.has(e);
-    b.disabled = true; b.classList.remove("sel");
-    if(sel && was){ b.classList.add("ok"); ok++; } else if(sel && !was){ b.classList.add("no"); } else if(!sel && was){ b.classList.add("miss"); }
-  });
-  $("#g-n").textContent = ok; $("#g-result").hidden = false; st.textContent = "";
-  $("#g-msg").textContent = ok >= 6 ? "చాలా బాగుంది! ఇంకా వేగంగా, ఇంకా ఎక్కువ గుర్తుపెట్టుకునే Techniques ని Live లో చూపిస్తాను." : "పర్వాలేదు. Memory ఒక Skill, సరైన Technique తో మెరుగవుతుంది. ఆ Techniques ని Live లో చూపిస్తాను.";
-  show(["g-again","g-cta"]);
-}
-$("#g-start").addEventListener("click", start);
-$("#g-check").addEventListener("click", check);
-$("#g-again").addEventListener("click", () => { idle(); start(); });
-idle();
-
-// ---- registration modal ----
+// modal
 const modal = $("#reg-modal"); let lastFocus = null;
 function openModal(e){ if(e) e.preventDefault(); lastFocus = document.activeElement; modal.hidden = false; document.body.style.overflow = "hidden"; showStep(1); setTimeout(()=>$("#f-who").focus(),30); }
 function closeModal(){ modal.hidden = true; document.body.style.overflow = ""; if(lastFocus) lastFocus.focus(); }
@@ -557,14 +567,14 @@ $("#f-commit").addEventListener("change", () => {
 });
 $("#f-next").addEventListener("click", () => {
   const ids = ["f-who","f-class","f-challenge","f-live","f-commit"];
-  const filled = ids.every(id => $("#"+id).value);
-  $("#e1").hidden = filled; if(filled && $("#f-commit").value !== "not_now"){ showStep(2); $("#f-name").focus(); buildLink(); }
+  const ok = ids.every(id => $("#"+id).value) && $("#f-commit").value !== "not_now";
+  $("#e1").hidden = ids.every(id => $("#"+id).value); if(ok){ showStep(2); $("#f-name").focus(); buildLink(); }
 });
 $("#f-back").addEventListener("click", () => showStep(1));
 
 function buildLink(){
   const v = id => $("#"+id).value.trim();
-  const msg = "Namaste, nenu " + (v("f-name") || "[peru]") + " (" + (v("f-town") || "[ooru]") + "). '" + CONFIG.webinar + "' (" + CONFIG.date + ", " + CONFIG.time + ") ki free seat hold cheyyandi.\nNenu: " + v("f-who") + "\nPilla class: " + v("f-class") + "\nSamasya: " + v("f-challenge") + "\nNaa number: " + (v("f-phone") || "[number]") + (v("f-why") ? "\nKorukunedi: " + v("f-why") : "") + (v("f-ask") ? "\nPrashna: " + v("f-ask") : "");
+  const msg = "Namaste, nenu " + (v("f-name") || "[peru]") + " (" + (v("f-town") || "[ooru]") + "). '" + CONFIG.masterclass + "' (" + CONFIG.date + ", " + CONFIG.time + ") ki free seat hold cheyyandi.\nNenu: " + v("f-who") + "\nPilla class: " + v("f-class") + "\nSamasya: " + v("f-challenge") + "\nNaa number: " + (v("f-phone") || "[number]") + (v("f-why") ? "\nKorukunedi: " + v("f-why") : "") + (v("f-ask") ? "\nPrashna: " + v("f-ask") : "");
   $("#f-submit").href = "https://wa.me/" + CONFIG.whatsapp + "?text=" + encodeURIComponent(msg);
 }
 ["f-name","f-phone","f-town","f-why","f-ask","f-who","f-class","f-challenge","f-live"].forEach(id => $("#"+id).addEventListener("input", buildLink));

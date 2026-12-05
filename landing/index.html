@@ -62,7 +62,7 @@ body[data-lang="tg"] .te{display:none}
 .note{font-size:14px;color:#b9cfc6;margin-top:14px}
 .portrait{position:relative;justify-self:center;width:min(100%,300px)}
 .portrait::before{content:"";position:absolute;inset:18px -16px -16px 18px;border:3px dashed var(--gold);border-radius:150px 150px 18px 18px}
-.portrait img{position:relative;border-radius:150px 150px 18px 18px;aspect-ratio:4/5;object-fit:cover;object-position:50% 25%;width:100%}
+.portrait img{position:relative;border-radius:150px 150px 18px 18px;aspect-ratio:4/5;object-fit:cover;object-position:50% 8%;width:100%;height:auto}
 
 /* sections */
 section{padding:64px 0}
@@ -104,7 +104,7 @@ h2{font-size:clamp(26px,4vw,38px);font-weight:800}
 
 /* host */
 .host .wrap{display:grid;grid-template-columns:.8fr 1.2fr;gap:44px;align-items:center}
-.host img{border-radius:18px;aspect-ratio:1109/869;object-fit:cover;width:100%;border:4px solid var(--board)}
+.cut{background:radial-gradient(circle at 50% 35%,#18594b,var(--board) 70%);border-radius:22px;border-bottom:6px solid var(--gold);display:flex;justify-content:center;align-items:flex-end;padding:28px 20px 0;overflow:hidden}.cut img{width:min(100%,340px);height:auto}
 .host p{margin-top:14px;color:var(--muted)}
 .ph{background:#fff1cf;color:var(--gold-ink);padding:0 6px;border-radius:4px;font-weight:500}
 
@@ -140,7 +140,7 @@ footer{background:var(--board-2);color:#b9cfc6;font-size:13px;padding:30px 0 90p
   .hero .wrap,.host .wrap,.regbox{grid-template-columns:1fr}
   .secrets .grid{grid-template-columns:1fr}
   .checks,.gains ul{grid-template-columns:1fr}
-  .portrait{width:170px;order:0;margin:6px 0 0}.portrait::before{inset:10px -8px -8px 10px}.portrait img{aspect-ratio:1/1;border-radius:90px 90px 14px 14px}
+  .portrait{width:170px;order:0;margin:6px 0 0}.portrait::before{inset:10px -8px -8px 10px}.portrait img{height:auto;aspect-ratio:1/1;border-radius:90px 90px 14px 14px;object-position:50% 14%}
   section{padding:48px 0}
   .regbox{padding:24px 20px}
   .sticky{display:block}
@@ -253,7 +253,7 @@ footer{background:var(--board-2);color:#b9cfc6;font-size:13px;padding:30px 0 90p
 
 <section class="host" id="host">
   <div class="wrap">
-    <img src="host-board.jpg" alt="Webinar host in a maroon blazer against a green backdrop" width="1109" height="869" loading="lazy">
+    <div class="cut"><img src="host-cutout.png" alt="Webinar host in a maroon blazer" width="535" height="813" loading="lazy"></div>
     <div>
       <div class="kicker"><span class="tg">Mee host</span><span class="te">మీ హోస్ట్</span></div>
       <h2 data-cfg="host">[YOUR NAME]</h2>

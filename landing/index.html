@@ -114,7 +114,7 @@ section{padding-block:64px;position:relative}
 .chk:hover{border-color:rgba(255,215,120,.5)}
 .chk .tick{flex:0 0 26px;width:26px;height:26px;border-radius:7px;border:2px solid rgba(255,215,120,.7);color:transparent;display:grid;place-items:center;font-weight:900;font-size:.85rem;margin-top:2px;transition:background .15s}
 .chk[aria-pressed="true"]{background:rgba(255,157,46,.14);border-color:var(--amber-2)}
-.chk[aria-pressed="true"] .tick{background:var(--grad-gold);border-color:transparent;color:#fff}
+.chk[aria-pressed="true"] .tick{background:var(--amber);border-color:transparent;color:#fff}
 .notalone{text-align:center;margin-top:34px}
 .notalone .cnt{font-weight:800;color:var(--sun);margin-bottom:6px}
 .notalone .lead1{font-weight:600}
@@ -237,6 +237,63 @@ footer .disc{max-width:760px;margin:14px auto 0;color:#9a93bd}
 .band p{color:#efe9ff;margin-top:10px;font-weight:600}
 .trust{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:18px}
 .trust span{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.3);border-radius:30px;padding:6px 14px;font-weight:700;font-size:.85rem;color:#fff}
+
+/* ---- hand-finished pass: quieter, more editorial ---- */
+:root{--shadow:0 1px 2px rgba(20,18,31,.06),0 12px 28px -16px rgba(43,26,117,.28);--shadow-sm:0 1px 2px rgba(20,18,31,.05),0 8px 20px -14px rgba(43,26,117,.25);--radius:14px}
+.i{width:1em;height:1em;flex:none}
+.gbtn::after,.btn::after{display:none}
+.gbtn,.btn{box-shadow:0 1px 0 rgba(255,255,255,.35) inset,0 10px 22px -12px rgba(200,90,0,.7);border-radius:12px;padding:15px 30px}
+.gbtn:hover,.btn:hover{box-shadow:0 1px 0 rgba(255,255,255,.35) inset,0 14px 26px -12px rgba(200,90,0,.8)}
+.livetag{background:rgba(0,0,0,.18);border-radius:6px}
+.topbar .dot{animation:none}
+.opb{box-shadow:none;border-radius:14px;border-width:1px;background:rgba(255,194,74,.06)}
+.eyebrow{background:none;border:0;border-radius:0;padding:0 0 0 34px;position:relative;letter-spacing:.14em;font-size:.74rem;color:var(--violet)}
+.eyebrow::before{content:"";position:absolute;left:0;top:50%;width:24px;height:2px;background:currentColor;opacity:.7}
+.dark .eyebrow{background:none;border:0;color:var(--sun)}
+.sec-head{margin-bottom:44px}
+h2{letter-spacing:-.015em}
+section{padding-block:76px}
+.gold{background:none;color:var(--amber);-webkit-text-fill-color:currentColor;position:relative;white-space:normal}
+.dark .gold,.hero-head h1 .gold{background:none;color:var(--sun);-webkit-text-fill-color:currentColor}
+.opb .l2{background:none;color:#ffd27a;-webkit-text-fill-color:currentColor}
+.skill-pills span{border-radius:8px;background:rgba(255,255,255,.06);font-weight:600;padding:7px 12px 7px 30px;position:relative}
+.skill-pills span::before,.h2list li::before{content:"";position:absolute;left:11px;top:50%;width:6px;height:11px;border:solid var(--amber-2);border-width:0 2px 2px 0;transform:translateY(-62%) rotate(45deg)}
+.h2list li{position:relative;padding-left:28px}
+.h2list li::before{left:6px;top:.8em;transform:translateY(-62%) rotate(45deg)}
+.herophoto{border-radius:16px;border-width:0}
+.card{border-radius:16px;box-shadow:0 24px 50px -24px rgba(0,0,0,.55)}
+.ti{border-radius:8px;background:var(--indigo-2)}
+.tile{border-radius:10px}
+.cdn div{border-width:2px;border-radius:12px;width:66px;height:66px}
+.ben{border-radius:14px;background:#221361;padding:24px 16px;text-align:left;max-width:216px}
+.ben .bi{width:42px;height:42px;border-radius:10px;background:rgba(255,194,74,.14);color:#ffc24a;display:grid;place-items:center;font-size:1.35rem;margin-bottom:12px}
+.ben h3{margin:0 0 6px}
+.whybox li{border-radius:10px}
+.ba{border-radius:14px}
+.ba li{align-items:flex-start}
+.ba li span{flex:none;width:20px;height:20px;margin-top:3px;font-size:1.25rem;display:grid;place-items:center}
+.ba .no{color:var(--red)} .ba .yes{color:var(--green)}
+.ba .bh{font-size:1rem;letter-spacing:.02em;text-transform:none;padding-bottom:10px;border-bottom:1px solid rgba(0,0,0,.08)}
+.scard{border-radius:14px;box-shadow:var(--shadow-sm)}
+.scard:hover{transform:none;border-color:var(--violet)}
+.scard .ic{box-shadow:none;border-radius:12px;background:var(--indigo-2);color:#fff;font-size:1.6rem}
+.scard .num{font-family:Georgia,"Noto Serif",serif;font-weight:700;color:#efeaff}
+.aud{border-radius:14px;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.14);align-items:flex-start;text-align:left}
+.aud:hover{transform:none;border-color:rgba(255,215,120,.6)}
+.aud-ic{width:46px;height:46px;border-radius:10px;font-size:1.4rem;background:rgba(255,215,120,.12);border:0;color:var(--sun)}
+.offer{border-radius:16px;border-width:1px;border-color:var(--line)}
+.stack li{display:flex;gap:12px;align-items:flex-start}
+.stack .ic{color:var(--amber);font-size:1.25rem;margin:2px 0 0;flex:none}
+.faq details{border-radius:10px}
+.mentor-photo{border-radius:14px}
+.band{border-radius:16px;background:linear-gradient(120deg,#231366,#4a32c4);box-shadow:none}
+.trust span{border-radius:6px;background:rgba(255,255,255,.1)}
+.modal-box{border-radius:16px}.field{border-radius:10px}
+.pledge,.fitbox,.note-box{border-radius:10px}
+.steps-bar span{border-radius:8px}
+.chk{border-radius:10px}.chk .tick{border-radius:6px}
+.closers{font-size:1.02rem}
+@media(max-width:760px){section{padding-block:56px}.ben{max-width:none}}
 </style>
 </head>
 <body>
@@ -246,7 +303,7 @@ footer .disc{max-width:760px;margin:14px auto 0;color:#9a93bd}
   <a href="#register" class="btn" data-open><span class="livetag sm">● LIVE</span>FREE Register →</a>
 </div>
 
-<div class="topbar"><span class="dot">●</span> 🔥 <b class="js-seats">Limited Seats</b> &nbsp;•&nbsp; FREE LIVE Masterclass &nbsp;•&nbsp; <b class="js-date">[తేదీ]</b> &nbsp;•&nbsp; <span class="js-time">[టైమ్]</span> &nbsp;•&nbsp; 90 నిమిషాలు &nbsp;•&nbsp; <span class="js-platform">Zoom</span> · Telugu</div>
+<div class="topbar"><span class="dot">●</span> <b class="js-seats">Limited Seats</b> &nbsp;•&nbsp; FREE LIVE Masterclass &nbsp;•&nbsp; <b class="js-date">[తేదీ]</b> &nbsp;•&nbsp; <span class="js-time">[టైమ్]</span> &nbsp;•&nbsp; 90 నిమిషాలు &nbsp;•&nbsp; <span class="js-platform">Zoom</span> · Telugu</div>
 
 <!-- HERO -->
 <header class="hero dark">
@@ -256,7 +313,7 @@ footer .disc{max-width:760px;margin:14px auto 0;color:#9a93bd}
       <h1>మీ పిల్లల్ని <span class="gold">Memory Champion</span> లా తయారుచేసే 3 Secrets</h1>
       <p style="margin:0 auto 12px;max-width:760px;font-weight:900;color:#ffc24a;font-size:clamp(1.05rem,3.2vw,1.4rem);line-height:1.4">చదివింది మర్చిపోకుండా · Focus తో · Confidence తో: ఈ రోజే ఇంట్లో మొదలుపెట్టండి.</p>
       <p class="sub">ఈ 90 నిమిషాల Free Masterclass లో — <b>ఇంట్లో Learning Environment, రోజువారీ Habits, Academic + Memory Techniques</b> — Mobile, Junk Food, Concentration సమస్యలకు <b>Simple Telugu లో</b> Practical Solutions చూపిస్తాను.</p>
-      <div class="skill-pills"><span>✅ Tuitions మార్చాల్సిన అవసరం లేదు</span><span>✅ ఇంట్లోనే మొదలుపెట్టవచ్చు</span><span>✅ Technical Knowledge అవసరం లేదు</span></div>
+      <div class="skill-pills"><span>Tuitions మార్చాల్సిన అవసరం లేదు</span><span>ఇంట్లోనే మొదలుపెట్టవచ్చు</span><span>Technical Knowledge అవసరం లేదు</span></div>
     </div>
     <div class="hero-grid">
       <div class="herophoto"><img src="host-cutout.png" width="535" height="813" fetchpriority="high" alt="Masterclass host in a maroon blazer"></div>
@@ -277,10 +334,10 @@ footer .disc{max-width:760px;margin:14px auto 0;color:#9a93bd}
       <p class="quote">పిల్లల Memory ఒక Skill — Train చేస్తే పెరుగుతుంది.</p>
       <p class="h2t">ఈ FREE Masterclass లో నేర్చుకోండి:</p>
       <ul class="h2list">
-        <li>✅ ఇంట్లో Focus పెంచే <b>Learning Environment</b> ఎలా Set చేయాలి</li>
-        <li>✅ Mobile, Junk Food నుండి దూరం చేసే <b>Daily Habits</b></li>
-        <li>✅ <b>Understanding the Brain Functions &amp; Memory</b></li>
-        <li>✅ Confidence, Recognition, Memory Champion దిశగా <b>మొదటి అడుగులు</b></li>
+        <li>ఇంట్లో Focus పెంచే <b>Learning Environment</b> ఎలా Set చేయాలి</li>
+        <li>Mobile, Junk Food నుండి దూరం చేసే <b>Daily Habits</b></li>
+        <li><b>Understanding the Brain Functions &amp; Memory</b></li>
+        <li>Confidence, Recognition, Memory Champion దిశగా <b>మొదటి అడుగులు</b></li>
       </ul>
     </div>
     <p class="hero-disc">Memory Champion అనేది ఒక లక్ష్యం, Guarantee కాదు. Results ప్రతి పిల్ల Practice, Effort, Time మీద ఆధారపడతాయి.</p>
@@ -290,7 +347,7 @@ footer .disc{max-width:760px;margin:14px auto 0;color:#9a93bd}
 <!-- PAIN -->
 <section>
   <div class="wrap">
-    <div class="sec-head"><span class="eyebrow">😓 Real Talk</span><h2>మీ పిల్లలు కష్టపడి చదువుతారు. <span class="gold">అయినా పరీక్షలో గుర్తురావట్లేదా?</span></h2></div>
+    <div class="sec-head"><span class="eyebrow">Real Talk</span><h2>మీ పిల్లలు కష్టపడి చదువుతారు. <span class="gold">అయినా పరీక్షలో గుర్తురావట్లేదా?</span></h2></div>
     <div class="verdict"><p>Problem మీ పిల్ల తెలివితేటలు కాదు. వాళ్ళ కష్టం కూడా కాదు.</p>Problem <span class="u-gold">నేర్చుకునే పద్ధతి, ఇంటి వాతావరణం, రోజువారీ అలవాట్లు</span>. Memory ఒక Skill — సరైన Technique తో Train చేయవచ్చు.</div>
   </div>
 </section>
@@ -298,7 +355,7 @@ footer .disc{max-width:760px;margin:14px auto 0;color:#9a93bd}
 <!-- CHALLENGES -->
 <section class="dark">
   <div class="wrap">
-    <div class="sec-head"><span class="eyebrow">😟 Be Honest</span><h2>Do These <span class="gold">Sound Familiar?</span></h2><p>మీ ఇంట్లో జరుగుతున్నవాటిని Tick చేయండి 👇</p></div>
+    <div class="sec-head"><span class="eyebrow">Be Honest</span><h2>Do These <span class="gold">Sound Familiar?</span></h2><p>మీ ఇంట్లో జరుగుతున్నవాటిని Tick చేయండి </p></div>
     <ul class="chal" id="chal"></ul>
     <div class="notalone">
       <p class="cnt" id="chal-count" hidden></p>
@@ -313,13 +370,13 @@ footer .disc{max-width:760px;margin:14px auto 0;color:#9a93bd}
 <!-- BENEFITS -->
 <section class="alt">
   <div class="wrap">
-    <div class="sec-head"><span class="eyebrow">🎯 What You Get</span><h2>ఈ Masterclass మీకు <span class="gold">ఏమి అందిస్తుంది?</span></h2><p>మీ పిల్లల భవిష్యత్తు కోసం ఒక Clear, Practical Path.</p></div>
+    <div class="sec-head"><span class="eyebrow">What You Get</span><h2>ఈ Masterclass మీకు <span class="gold">ఏమి అందిస్తుంది?</span></h2><p>మీ పిల్లల భవిష్యత్తు కోసం ఒక Clear, Practical Path.</p></div>
     <div class="bens">
-      <div class="ben"><div class="bi">🧠</div><h3>మెరుగైన Memory</h3><p>చదివింది గుర్తుపెట్టుకునే Techniques.</p></div>
-      <div class="ben"><div class="bi">⚡</div><h3>వేగంగా Learning</h3><p>తక్కువ Time లో ఎక్కువ నేర్చుకునే పద్ధతి.</p></div>
-      <div class="ben"><div class="bi">🔬</div><h3>Understanding the Brain Functions &amp; Memory</h3><p>మెదడు ఎలా పనిచేస్తుందో, Memory ఎలా ఏర్పడుతుందో Simple గా.</p></div>
-      <div class="ben"><div class="bi">🤔</div><h3>Why Do Children Forget So Easily</h3><p>పిల్లలు ఎందుకు త్వరగా మర్చిపోతారో, అసలు కారణాలు.</p></div>
-      <div class="ben"><div class="bi">📵</div><h3>Mobile &amp; Junk Food Control</h3><p>గొడవ లేకుండా అలవాట్లు మార్చే Simple Steps.</p></div>
+      <div class="ben"><div class="bi"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9.5 3A3.5 3.5 0 0 0 6 6.5a3 3 0 0 0-2 2.8A3.2 3.2 0 0 0 5.5 15 3.5 3.5 0 0 0 9 20h.5V3zM14.5 3A3.5 3.5 0 0 1 18 6.5a3 3 0 0 1 2 2.8A3.2 3.2 0 0 1 18.5 15a3.5 3.5 0 0 1-3.5 5h-.5V3z"/></svg></div><h3>మెరుగైన Memory</h3><p>చదివింది గుర్తుపెట్టుకునే Techniques.</p></div>
+      <div class="ben"><div class="bi"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg></div><h3>వేగంగా Learning</h3><p>తక్కువ Time లో ఎక్కువ నేర్చుకునే పద్ధతి.</p></div>
+      <div class="ben"><div class="bi"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg></div><h3>Understanding the Brain Functions &amp; Memory</h3><p>మెదడు ఎలా పనిచేస్తుందో, Memory ఎలా ఏర్పడుతుందో Simple గా.</p></div>
+      <div class="ben"><div class="bi"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.5 9a2.5 2.5 0 1 1 3.5 2.3c-.7.4-1 .9-1 1.7M12 17h.01"/></svg></div><h3>Why Do Children Forget So Easily</h3><p>పిల్లలు ఎందుకు త్వరగా మర్చిపోతారో, అసలు కారణాలు.</p></div>
+      <div class="ben"><div class="bi"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="m3 3 18 18"/></svg></div><h3>Mobile &amp; Junk Food Control</h3><p>గొడవ లేకుండా అలవాట్లు మార్చే Simple Steps.</p></div>
     </div>
   </div>
 </section>
@@ -327,7 +384,7 @@ footer .disc{max-width:760px;margin:14px auto 0;color:#9a93bd}
 <!-- WHY DIFFERENT -->
 <section>
   <div class="wrap">
-    <div class="sec-head"><span class="eyebrow">🧩 Why This Masterclass Is Different</span><h2>🔥 ఈ Masterclass <span class="gold">ఎందుకు Different?</span></h2></div>
+    <div class="sec-head"><span class="eyebrow">Why This Masterclass Is Different</span><h2>ఈ Masterclass <span class="gold">ఎందుకు Different?</span></h2></div>
     <ul class="whybox">
       <li class="x"><span>✕</span>Theory కాదు. Motivation Speech కాదు.</li>
       <li class="ok"><span>✓</span>Telugu లో, Simple గా — Environment + Habits + Memory మూడూ కలిపి</li>
@@ -337,24 +394,24 @@ footer .disc{max-width:760px;margin:14px auto 0;color:#9a93bd}
     </ul>
     <p class="whyline">మీరు Information మాత్రమే తీసుకెళ్ళరు — <b>మీ పిల్లల కోసం ఇంట్లో అమలు చేసే ఒక Plan</b> తీసుకెళ్తారు.</p>
     <div class="ba-grid">
-      <div class="ba bad"><div class="bh">ఇప్పుడు ఇంట్లో 📉</div><ul>
-        <li><span>😟</span>చదివింది గుర్తురావట్లేదు</li>
-        <li><span>😟</span>Concentration నిలవట్లేదు</li>
-        <li><span>😟</span>Mobile, Junk Food మీద రోజూ గొడవ</li>
-        <li><span>😟</span>Tuitions పెట్టినా Improvement తక్కువ</li>
-        <li><span>😟</span>Confidence లేదు</li>
-        <li><span>😟</span>ఏం చేయాలో Clarity లేదు</li></ul></div>
-      <div class="ba good"><div class="bh">Masterclass తర్వాత 📈</div><ul>
-        <li><span>🏆</span>Focus కి అనుకూలమైన ఇంటి వాతావరణం</li>
-        <li><span>🏆</span>మంచి Habits కి Simple Routine</li>
-        <li><span>🏆</span>వేగంగా గుర్తుపెట్టుకునే Techniques పరిచయం</li>
-        <li><span>🏆</span>పిల్లల్లో Confidence పెంచే మార్గం</li>
-        <li><span>🏆</span>Memory Champion దిశగా మొదటి అడుగులు</li>
-        <li><span>🏆</span>Parents కి స్పష్టమైన Plan</li></ul></div>
+      <div class="ba bad"><div class="bh">ఇప్పుడు ఇంట్లో</div><ul>
+        <li><span class="no"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m9 9 6 6M15 9l-6 6"/></svg></span>చదివింది గుర్తురావట్లేదు</li>
+        <li><span class="no"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m9 9 6 6M15 9l-6 6"/></svg></span>Concentration నిలవట్లేదు</li>
+        <li><span class="no"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m9 9 6 6M15 9l-6 6"/></svg></span>Mobile, Junk Food మీద రోజూ గొడవ</li>
+        <li><span class="no"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m9 9 6 6M15 9l-6 6"/></svg></span>Tuitions పెట్టినా Improvement తక్కువ</li>
+        <li><span class="no"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m9 9 6 6M15 9l-6 6"/></svg></span>Confidence లేదు</li>
+        <li><span class="no"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m9 9 6 6M15 9l-6 6"/></svg></span>ఏం చేయాలో Clarity లేదు</li></ul></div>
+      <div class="ba good"><div class="bh">Masterclass తర్వాత </div><ul>
+        <li><span class="yes"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8 12 3 3 5-6"/></svg></span>Focus కి అనుకూలమైన ఇంటి వాతావరణం</li>
+        <li><span class="yes"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8 12 3 3 5-6"/></svg></span>మంచి Habits కి Simple Routine</li>
+        <li><span class="yes"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8 12 3 3 5-6"/></svg></span>వేగంగా గుర్తుపెట్టుకునే Techniques పరిచయం</li>
+        <li><span class="yes"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8 12 3 3 5-6"/></svg></span>పిల్లల్లో Confidence పెంచే మార్గం</li>
+        <li><span class="yes"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8 12 3 3 5-6"/></svg></span>Memory Champion దిశగా మొదటి అడుగులు</li>
+        <li><span class="yes"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8 12 3 3 5-6"/></svg></span>Parents కి స్పష్టమైన Plan</li></ul></div>
     </div>
     <div class="closers">
-      <p>💸 "రేపు చూద్దాం" అని ఇంకా Time Waste చేయకండి.</p>
-      <p class="strong">🔥 ఈ Free Masterclass లో Join అయ్యి — మీ పిల్లల Memory, Focus, Confidence కోసం 3 Secrets తెలుసుకోండి.</p>
+      <p>"రేపు చూద్దాం" అని ఇంకా Time Waste చేయకండి.</p>
+      <p class="strong">ఈ Free Masterclass లో Join అయ్యి — మీ పిల్లల Memory, Focus, Confidence కోసం 3 Secrets తెలుసుకోండి.</p>
     </div>
     <div class="cta-wrap"><a href="#register" class="gbtn" data-open><span class="livetag">● ATTEND LIVE</span><b>నా Free Seat Book చేయండి →</b></a></div>
   </div>
@@ -365,13 +422,13 @@ footer .disc{max-width:760px;margin:14px auto 0;color:#9a93bd}
   <div class="wrap">
     <div class="sec-head"><span class="eyebrow">What You'll Learn</span><h2>ఈ Masterclass లో మీరు నేర్చుకునే <span class="gold">3 Secrets</span></h2><p>ప్రతి Secret ని ఈ రోజే ఇంట్లో మొదలుపెట్టవచ్చు.</p></div>
     <div class="grid-3">
-      <div class="scard"><span class="num">1</span><div class="ic">🏡</div><span class="tag">SECRET #1</span><h3>Learning Environment</h3>
+      <div class="scard"><span class="num">1</span><div class="ic"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 11 9-8 9 8M5 10v10h14V10M10 20v-6h4v6"/></svg></div><span class="tag">SECRET #1</span><h3>Learning Environment</h3>
         <p class="q">Table, Light, Books అందరూ ఇస్తారు. కానీ Focus అయ్యే వాతావరణం?</p>
         <p>Mobile, Noise, Routine — ఇంట్లో <b>Focus ని చంపేవి</b> కనిపెట్టి, చిన్న Study Corner ని "Focus Zone" గా ఎలా మార్చాలో.</p></div>
-      <div class="scard"><span class="num">2</span><div class="ic">🌱</div><span class="tag">SECRET #2</span><h3>Daily Habits</h3>
+      <div class="scard"><span class="num">2</span><div class="ic"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21v-9M12 12C12 8 9 6 4 6c0 4 3 6 8 6zM12 14c0-3 2-5 7-5 0 3-2 5-7 5z"/></svg></div><span class="tag">SECRET #2</span><h3>Daily Habits</h3>
         <p class="q">"చదువుకో" అని రోజూ చెబుతున్నాం. చదువు ముందు, తర్వాత ఏం జరుగుతోంది?</p>
         <p>నిద్ర, భోజనం, Screen Time, Revision — <b>Concentration, Memory కి సహాయం చేసే</b> రోజువారీ అలవాట్లు.</p></div>
-      <div class="scard"><span class="num">3</span><div class="ic">🧠</div><span class="tag">SECRET #3</span><h3>Academic + Memory Skills</h3>
+      <div class="scard"><span class="num">3</span><div class="ic"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9.5 3A3.5 3.5 0 0 0 6 6.5a3 3 0 0 0-2 2.8A3.2 3.2 0 0 0 5.5 15 3.5 3.5 0 0 0 9 20h.5V3zM14.5 3A3.5 3.5 0 0 1 18 6.5a3 3 0 0 1 2 2.8A3.2 3.2 0 0 1 18.5 15a3.5 3.5 0 0 1-3.5 5h-.5V3z"/></svg></div><span class="tag">SECRET #3</span><h3>Academic + Memory Skills</h3>
         <p class="q">బట్టీ కొడితే పాఠం గుర్తుండదు. నేర్చుకునే పద్ధతి మారిస్తే?</p>
         <p>చిత్రాలు, కథలు, అనుబంధాలతో <b>వేగంగా గుర్తుపెట్టుకునే Techniques</b> — Live Demo తో.</p></div>
     </div>
@@ -382,13 +439,13 @@ footer .disc{max-width:760px;margin:14px auto 0;color:#9a93bd}
 <!-- WHO FOR -->
 <section class="dark">
   <div class="wrap">
-    <div class="sec-head"><span class="eyebrow">👑 Who Is This For?</span><h2>ఈ Masterclass కి <span class="gold">ఎవరు Attend అవ్వచ్చు?</span></h2></div>
+    <div class="sec-head"><span class="eyebrow">Who Is This For?</span><h2>ఈ Masterclass కి <span class="gold">ఎవరు Attend అవ్వచ్చు?</span></h2></div>
     <div class="aud-grid">
-      <div class="aud"><div class="aud-ic">📚</div><h3>Tuitions / Coaching పెట్టించే Parents</h3><p>ఖర్చు పెడుతున్నా ఆశించిన Improvement రావట్లేదని అనిపించే వాళ్ళు.</p></div>
-      <div class="aud"><div class="aud-ic">♟️</div><h3>Chess, Yoga, Activities కి పంపే Parents</h3><p>పిల్లల Future మీద దృష్టి ఉన్న, Focus &amp; Discipline కోరుకునే వాళ్ళు.</p></div>
-      <div class="aud"><div class="aud-ic">📵</div><h3>Mobile Addiction తో ఇబ్బంది పడే Parents</h3><p>Mobile, Junk Food మీద రోజూ గొడవ పడుతున్న వాళ్ళు.</p></div>
-      <div class="aud"><div class="aud-ic">🎯</div><h3>Academic Performance పెంచాలనుకునే Parents</h3><p>మర్చిపోవడం, Concentration లేకపోవడం తగ్గించాలనుకునే వాళ్ళు.</p></div>
-      <div class="aud"><div class="aud-ic">🚫</div><h3>ఎవరి కోసం కాదు</h3><p>"ఒక్క రోజులో Topper" లాంటి Miracle Promises కోసం వెతికే వాళ్ళ కోసం కాదు.</p></div>
+      <div class="aud"><div class="aud-ic"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h11a4 4 0 0 1 4 4v12H8a4 4 0 0 1-4-4zM4 16a4 4 0 0 1 4-4h11"/></svg></div><h3>Tuitions / Coaching పెట్టించే Parents</h3><p>ఖర్చు పెడుతున్నా ఆశించిన Improvement రావట్లేదని అనిపించే వాళ్ళు.</p></div>
+      <div class="aud"><div class="aud-ic"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4h6M12 4v3M8 21h8M9 21c0-4 1-5 1-8-2-1-3-3-3-5h10c0 2-1 4-3 5 0 3 1 4 1 8"/></svg></div><h3>Chess, Yoga, Activities కి పంపే Parents</h3><p>పిల్లల Future మీద దృష్టి ఉన్న, Focus &amp; Discipline కోరుకునే వాళ్ళు.</p></div>
+      <div class="aud"><div class="aud-ic"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="m3 3 18 18"/></svg></div><h3>Mobile Addiction తో ఇబ్బంది పడే Parents</h3><p>Mobile, Junk Food మీద రోజూ గొడవ పడుతున్న వాళ్ళు.</p></div>
+      <div class="aud"><div class="aud-ic"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></svg></div><h3>Academic Performance పెంచాలనుకునే Parents</h3><p>మర్చిపోవడం, Concentration లేకపోవడం తగ్గించాలనుకునే వాళ్ళు.</p></div>
+      <div class="aud"><div class="aud-ic"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m5.6 5.6 12.8 12.8"/></svg></div><h3>ఎవరి కోసం కాదు</h3><p>"ఒక్క రోజులో Topper" లాంటి Miracle Promises కోసం వెతికే వాళ్ళ కోసం కాదు.</p></div>
     </div>
   </div>
 </section>
@@ -399,7 +456,7 @@ footer .disc{max-width:760px;margin:14px auto 0;color:#9a93bd}
     <div class="band">
       <h2>మీ పిల్లలు <span class="y">Class లో, Stage మీద, Family ముందు</span> గుర్తింపు తెచ్చుకునే రోజు.</h2>
       <p>అది ఒక్క రోజులో రాదు. కానీ సరైన Environment, Habits, Memory Techniques తో ఈ రోజే మొదలవుతుంది.</p>
-      <div class="trust"><span>🧠 Better Memory</span><span>⚡ Faster Learning</span><span>💪 Confidence</span><span>🏆 Recognition</span></div>
+      <div class="trust"><span>Better Memory</span><span>Faster Learning</span><span>Confidence</span><span>Recognition</span></div>
       <div class="cta-wrap" style="margin-top:24px"><a href="#register" class="gbtn" data-open><span class="livetag">● LIMITED SEATS</span><b>నా Seat Hold చేయండి: FREE →</b></a></div>
     </div>
   </div>
@@ -408,13 +465,13 @@ footer .disc{max-width:760px;margin:14px auto 0;color:#9a93bd}
 <!-- GIFTS -->
 <section class="alt">
   <div class="wrap">
-    <div class="sec-head"><span class="eyebrow">🎁 Free Gifts</span><h2>Live గా Join అయితే <span class="gold">ఇవి Free</span></h2></div>
+    <div class="sec-head"><span class="eyebrow">Free Gifts</span><h2>Live గా Join అయితే <span class="gold">ఇవి Free</span></h2></div>
     <div class="offer">
       <h3>Parents Starter Kit</h3>
       <ul class="stack">
-        <li><span class="ic">🎁</span>Gift #1: Focus Zone Setup Checklist — ఇంట్లో Study Corner ని సిద్ధం చేసే Checklist</li>
-        <li><span class="ic">🎁</span>Gift #2: Daily Habit Tracker — నిద్ర, భోజనం, Screen Time ని Track చేసే Sheet</li>
-        <li><span class="ic">🎁</span>Gift #3: 7-Day Memory Starter Practice — మొదటి వారం చేయాల్సిన Simple Exercises</li>
+        <li><span class="ic"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="8" width="18" height="4"/><path d="M5 12v9h14v-9M12 8v13M12 8S10 3 8 4s0 4 4 4zM12 8s2-5 4-4 0 4-4 4z"/></svg></span>Gift #1: Focus Zone Setup Checklist — ఇంట్లో Study Corner ని సిద్ధం చేసే Checklist</li>
+        <li><span class="ic"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="8" width="18" height="4"/><path d="M5 12v9h14v-9M12 8v13M12 8S10 3 8 4s0 4 4 4zM12 8s2-5 4-4 0 4-4 4z"/></svg></span>Gift #2: Daily Habit Tracker — నిద్ర, భోజనం, Screen Time ని Track చేసే Sheet</li>
+        <li><span class="ic"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="8" width="18" height="4"/><path d="M5 12v9h14v-9M12 8v13M12 8S10 3 8 4s0 4 4 4zM12 8s2-5 4-4 0 4-4 4z"/></svg></span>Gift #3: 7-Day Memory Starter Practice — మొదటి వారం చేయాల్సిన Simple Exercises</li>
       </ul>
       <div class="final"><div class="big">FREE</div></div>
       <div class="cta-wrap" style="margin-top:22px"><a href="#register" class="gbtn" data-open><span class="livetag">● ATTEND LIVE</span><b>నా Free Seat Book చేయండి →</b></a></div>
@@ -425,7 +482,7 @@ footer .disc{max-width:760px;margin:14px auto 0;color:#9a93bd}
 <!-- FAQ -->
 <section>
   <div class="wrap">
-    <div class="sec-head"><span class="eyebrow">❓ FAQ</span><h2>మీకు ఉండే <span class="gold">Questions</span></h2></div>
+    <div class="sec-head"><span class="eyebrow">FAQ</span><h2>మీకు ఉండే <span class="gold">Questions</span></h2></div>
     <div class="faq">
       <details open><summary>ఇది నిజంగా Free నా?</summary><div class="a">అవును. ఒక్క రూపాయి కూడా లేదు. Card / UPI details అడగము.</div></details>
       <details><summary>ఎవరు Attend అవ్వాలి? పిల్లలు రావాలా?</summary><div class="a">ఇది Parents కోసం. <span class="ph">[USER TO CONFIRM: పిల్లల వయసు / తరగతి పరిధి, పిల్లలు కూర్చోవచ్చా]</span></div></details>
@@ -443,7 +500,7 @@ footer .disc{max-width:760px;margin:14px auto 0;color:#9a93bd}
     <div class="mentor">
       <div class="mentor-photo"><img src="host-hero.jpg" width="852" height="1280" loading="lazy" alt="Masterclass host in a blue blazer"></div>
       <div>
-        <span class="eyebrow">👨‍💼 Meet Your Host</span>
+        <span class="eyebrow">Meet Your Host</span>
         <h2 style="margin-top:14px" class="js-host">[YOUR NAME]</h2>
         <div class="title">Memory Trainer · <span class="ph">[USER TO FILL: your title / academy name]</span></div>
         <p>Telugu Parents కి Memory, Learning Skills నేర్పిస్తారు. ఈ Masterclass లో అవి Simple గా, మీ ఇంట్లో వాడుకునేలా చెబుతారు.</p>
@@ -462,7 +519,7 @@ footer .disc{max-width:760px;margin:14px auto 0;color:#9a93bd}
 <section class="final-cta" id="register">
   <div class="wrap">
     <div class="final-hook">
-      <span class="eyebrow">🚀 మీ పిల్లల Future కోసం ఈ రోజే</span>
+      <span class="eyebrow">మీ పిల్లల Future కోసం ఈ రోజే</span>
       <p class="big">"తర్వాత చూద్దాం" అని ఇంకో సంవత్సరం వాయిదా వేయకండి. <span class="gold">మీ పిల్లల Memory, Focus, Confidence కోసం ఈ 3 Secrets తెలుసుకోండి.</span></p>
       <p>90 నిమిషాలు. Free. Live. Telugu లో.</p>
     </div>
@@ -487,7 +544,7 @@ footer .disc{max-width:760px;margin:14px auto 0;color:#9a93bd}
     <div class="steps-bar"><span class="on" id="sb1">1. Quick Questions</span><span id="sb2">2. మీ Details</span></div>
     <form id="reg-form" novalidate>
       <div id="step1">
-        <div class="fitbox">🚫 "ఒక్క రోజులో Topper" లాంటి Miracle Results కోసం వెతికే వాళ్ళకి కాదు.<br>✅ పిల్లల Memory, Focus, Confidence కోసం ఇంట్లో Practical Steps అమలు చేయాలనుకునే Parents కోసం.</div>
+        <div class="fitbox">✕ "ఒక్క రోజులో Topper" లాంటి Miracle Results కోసం వెతికే వాళ్ళకి కాదు.<br>పిల్లల Memory, Focus, Confidence కోసం ఇంట్లో Practical Steps అమలు చేయాలనుకునే Parents కోసం.</div>
         <label class="lbl" for="f-who">Q1. మీరు ఎవరు?</label>
         <select class="field" id="f-who"><option value="">Select చేయండి</option><option>తల్లి (Mother)</option><option>తండ్రి (Father)</option><option>ఇద్దరూ కలిసి వస్తాం</option><option>Guardian</option></select>
         <label class="lbl" for="f-class">Q2. మీ పిల్లలు ఏ తరగతిలో ఉన్నారు?</label>
@@ -497,7 +554,7 @@ footer .disc{max-width:760px;margin:14px auto 0;color:#9a93bd}
         <label class="lbl" for="f-live">Q4. ఆ రోజు, ఆ సమయానికి Live కి రాగలరా?</label>
         <select class="field" id="f-live"><option value="">Select చేయండి</option><option value="yes">అవును, Live కి వస్తాను</option><option value="part">కొంత సేపు మాత్రమే రాగలను</option></select>
         <label class="lbl" for="f-commit">Q5. నేర్చుకున్న Steps ని ఇంట్లో పిల్లలతో అమలు చేయడానికి మీరు ఎంత Committed?</label>
-        <select class="field" id="f-commit"><option value="">Select చేయండి</option><option value="yes">✅ అవును, నేను 100% Committed</option><option value="maybe">🤔 బహుశా</option><option value="not_now">❌ ఈసారి కాదు</option></select>
+        <select class="field" id="f-commit"><option value="">Select చేయండి</option><option value="yes">అవును, నేను 100% Committed</option><option value="maybe">బహుశా</option><option value="not_now">ఈసారి కాదు</option></select>
         <p class="note-box" id="commit-note" hidden></p>
         <p class="err" id="e1" hidden>అన్ని ప్రశ్నలకూ Select చేయండి.</p>
         <button type="button" class="btn" id="f-next">తర్వాత →</button>
@@ -516,7 +573,7 @@ footer .disc{max-width:760px;margin:14px auto 0;color:#9a93bd}
         <button type="button" class="back" id="f-back">← వెనక్కి</button>
       </div>
     </form>
-    <p class="form-note">🔒 మీ Number ని Masterclass updates కోసం మాత్రమే వాడతాం. బటన్ నొక్కగానే WhatsApp లో మీ వివరాలతో Message సిద్ధంగా ఉంటుంది, Send నొక్కండి.</p>
+    <p class="form-note">మీ Number ని Masterclass updates కోసం మాత్రమే వాడతాం. బటన్ నొక్కగానే WhatsApp లో మీ వివరాలతో Message సిద్ధంగా ఉంటుంది, Send నొక్కండి.</p>
   </div>
 </div>
 
@@ -595,6 +652,16 @@ if(CONFIG.start){
     $("#cd-d").textContent = p(Math.floor(d/864e5)); $("#cd-h").textContent = p(Math.floor(d%864e5/36e5)); $("#cd-m").textContent = p(Math.floor(d%36e5/6e4)); $("#cd-s").textContent = p(Math.floor(d%6e4/1e3)); };
   tick(); setInterval(tick, 1000);
 }
+
+/* tick list */
+(function(){
+  const items=["చదివింది పరీక్షకి గుర్తురావట్లేదు","Concentration ఎక్కువసేపు నిలవట్లేదు","ఏదైనా గుర్తుపెట్టుకోవడం చాలా నెమ్మదిగా ఉంది","Confidence తక్కువ — చెప్పగలిగినా చెప్పరు","Mobile నుండి దూరం చేయడం కష్టంగా ఉంది","Junk Food మీద రోజూ గొడవ","Tuitions పెట్టినా ఆశించిన Improvement రావట్లేదు","ఏం చేయాలో Clarity లేదు"];
+  const ul=document.getElementById("chal"),cnt=document.getElementById("chal-count");
+  if(!ul)return;
+  items.forEach(t=>{const li=document.createElement("li");const b=document.createElement("button");b.type="button";b.className="chk";b.setAttribute("aria-pressed","false");b.innerHTML='<span class="tick">\u2713</span><span></span>';b.lastChild.textContent=t;
+    b.addEventListener("click",()=>{b.setAttribute("aria-pressed",b.getAttribute("aria-pressed")==="true"?"false":"true");const n=ul.querySelectorAll('[aria-pressed="true"]').length;if(cnt){cnt.hidden=!n;cnt.textContent=n+" / "+items.length+" ticked"}});
+    li.appendChild(b);ul.appendChild(li)});
+})();
 </script>
 </body>
 </html>

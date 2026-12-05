@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="te">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#140b33">
+<title>Thank You — Seat Request Received</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;800&family=Noto+Sans+Telugu:wght@400;600;800&display=swap">
+<style>
+:root{--ink:#14121f;--sub:#5b5670;--muted:#8b8794;--line:#e7e3f2;--violet:#6d4bff;--indigo:#1a1046;--indigo-2:#2b1a75;--bg-dark:#140b33;--amber:#ff7a00;--amber-2:#ff9d2e;--sun:#ffd778;--bg2:#f6f4fc;--green:#16a34a;--font:"Poppins","Noto Sans Telugu",system-ui,sans-serif;color-scheme:light}
+*{box-sizing:border-box}
+body{margin:0;font-family:var(--font);color:var(--ink);background:var(--bg2);line-height:1.7;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+.wrap{max-width:860px;margin:0 auto;padding-inline:20px}
+h1,h2,h3{margin:0;line-height:1.32;font-weight:800;text-wrap:balance}
+p{margin:0;color:var(--sub)}
+.top{background:radial-gradient(800px 420px at 85% 0%,rgba(109,75,255,.5),transparent 60%),linear-gradient(160deg,var(--bg-dark),#1c1147 80%);color:#fff;text-align:center;padding:56px 0 92px}
+.tick{width:84px;height:84px;margin:0 auto 22px;border-radius:50%;background:rgba(255,157,46,.14);border:2px solid var(--amber-2);display:grid;place-items:center}
+.tick svg{width:42px;height:42px;stroke:var(--sun);stroke-width:3;fill:none;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:50;stroke-dashoffset:50;animation:draw .7s .3s ease forwards}
+@keyframes draw{to{stroke-dashoffset:0}}
+.tick{animation:pop .5s ease both}@keyframes pop{from{transform:scale(.6);opacity:0}}
+.top h1{font-size:clamp(1.6rem,5vw,2.5rem);color:#fff}
+.top h1 span{color:var(--sun)}
+.top p{color:#e1daf8;margin-top:12px;font-size:1.05rem}
+.card{position:relative;background:#fff;border:1px solid var(--line);border-radius:16px;padding:26px 24px;box-shadow:0 1px 2px rgba(20,18,31,.06),0 18px 40px -22px rgba(43,26,117,.35)}
+.main{margin-top:-56px}
+.tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-bottom:20px}
+.tile{background:#faf9ff;border:1px solid var(--line);border-radius:10px;padding:12px 14px}
+.tile small{display:block;font-size:.68rem;color:var(--muted);text-transform:uppercase;letter-spacing:.1em}
+.tile b{font-size:.98rem}
+.step{display:flex;gap:14px;padding:16px 0;border-top:1px solid var(--line)}
+.step:first-of-type{border-top:0}
+.num{flex:none;width:34px;height:34px;border-radius:10px;background:var(--indigo-2);color:#fff;display:grid;place-items:center;font-weight:800}
+.step h3{font-size:1.05rem}
+.step p{margin-top:2px;font-size:.95rem}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:linear-gradient(135deg,var(--amber-2),var(--amber));color:#fff;font:800 1rem var(--font);text-decoration:none;padding:14px 26px;border-radius:12px;border:0;cursor:pointer;box-shadow:0 10px 22px -12px rgba(200,90,0,.7);transition:transform .2s}
+.btn:hover{transform:translateY(-2px)}
+.btn.ghost{background:#fff;color:var(--indigo-2);border:1.5px solid var(--violet);box-shadow:none}
+.btn svg{width:20px;height:20px;fill:currentColor}
+.row{display:flex;flex-wrap:wrap;gap:10px;margin-top:12px}
+h2.sec{font-size:1.25rem;margin-bottom:6px}
+.gifts{list-style:none;padding:0;margin:12px 0 0;display:grid;gap:8px}
+.gifts li{padding:10px 14px;border-radius:10px;background:#fff6ec;border:1px dashed rgba(255,122,0,.45);font-weight:600;color:var(--ink);font-size:.95rem}
+.cd{display:none;gap:10px;justify-content:center;margin:6px 0 18px;text-align:center}
+.cd.on{display:flex}
+.cd div{width:70px;padding:10px 0;border-radius:12px;background:var(--indigo-2);color:#fff}
+.cd b{display:block;font-size:1.4rem;line-height:1.1;font-variant-numeric:tabular-nums}.cd small{font-size:.62rem;opacity:.8}
+.note{font-size:.82rem;color:var(--muted);text-align:center;margin:26px 0 40px}
+.note a{color:var(--violet);font-weight:700}
+.stack>*+*{margin-top:18px}
+@media(max-width:640px){.tiles{grid-template-columns:1fr}.btn{width:100%}.top{padding:44px 0 84px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}.tick svg{stroke-dashoffset:0}}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <div class="tick"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7"/></svg></div>
+  <h1>Thank You<span id="nm"></span>! 🎉<br><span>మీ Free Seat Request అందింది</span></h1>
+  <p>Registration పూర్తవ్వాలంటే కింద Step 1 చేయండి: WhatsApp లో Confirm Message పంపండి.</p>
+</div></header>
+
+<main class="wrap main stack">
+  <div class="card">
+    <div class="tiles">
+      <div class="tile"><small>Date</small><b id="d">[తేదీ]</b></div>
+      <div class="tile"><small>Time</small><b id="t">[టైమ్]</b></div>
+      <div class="tile"><small>Live on</small><b id="p">Zoom · Telugu</b></div>
+    </div>
+    <div class="cd" id="cd"><div><b id="cd-d">0</b><small>రోజులు</small></div><div><b id="cd-h">0</b><small>గంటలు</small></div><div><b id="cd-m">0</b><small>నిమిషాలు</small></div></div>
+
+    <div class="step"><div class="num">1</div><div><h3>WhatsApp లో Seat Confirm చేయండి</h3><p>మీ వివరాలతో Message సిద్ధంగా ఉంది. Send నొక్కితే మీ Seat Confirm అవుతుంది. WhatsApp తెరుచుకోకపోతే ఈ బటన్ నొక్కండి.</p>
+      <div class="row"><a class="btn" id="wa" href="#" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M20.5 3.5A11 11 0 0 0 3.2 17.3L2 22l4.8-1.2A11 11 0 0 0 22 12a10.9 10.9 0 0 0-1.5-8.5zM12 20a8.9 8.9 0 0 1-4.5-1.2l-.3-.2-2.8.7.8-2.7-.2-.3A9 9 0 1 1 12 20zm5-6.7c-.3-.1-1.6-.8-1.8-.9s-.4-.1-.6.1-.7.9-.8 1-.3.2-.6.1a7.3 7.3 0 0 1-3.6-3.1c-.3-.5.3-.5.8-1.5a.5.5 0 0 0 0-.5l-.8-1.9c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.900 11.900 0 0 0 4.600 4.100c1.700.7 2.400.8 3.200.7a2.700 2.700 0 0 0 1.800-1.300 2.200 2.200 0 0 0 .2-1.300c-.1-.1-.3-.2-.6-.3z"/></svg>WhatsApp లో Confirm చేయండి</a></div></div></div>
+    <div class="step"><div class="num">2</div><div><h3>Date, Time Save చేసుకోండి</h3><p>Phone Calendar లో / Alarm లో Masterclass Time పెట్టుకోండి. Live కి 10 నిమిషాలు ముందే Join అవ్వండి.</p></div></div>
+    <div class="step"><div class="num">3</div><div><h3>పిల్లలతో కలిసి Attend అవ్వండి (సాధ్యమైతే)</h3><p>Notebook, Pen తో కూర్చోండి. Live లో చెప్పే Simple Steps ని ఆ రోజే ఇంట్లో మొదలుపెట్టవచ్చు.</p></div></div>
+  </div>
+
+  <div class="card">
+    <h2 class="sec">Live గా Join అయితే మీకు Free</h2>
+    <ul class="gifts">
+      <li>Gift #1: Focus Zone Setup Checklist</li>
+      <li>Gift #2: Daily Habit Tracker</li>
+      <li>Gift #3: 7-Day Memory Starter Practice</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2 class="sec">మీకు తెలిసిన Parents కి కూడా చెప్పండి</h2>
+    <p>మీ పిల్లల్లానే ఇబ్బంది పడుతున్న మరో Parent కి ఈ Free Masterclass గురించి Share చేయండి.</p>
+    <div class="row"><a class="btn ghost" id="share" href="#" target="_blank" rel="noopener">WhatsApp లో Share చేయండి</a></div>
+  </div>
+
+  <p class="note">చూపిన Results typical కాదు, Guarantee కాదు. ఇది Educational Masterclass. · <a href="index.html">← Home Page కి తిరిగి వెళ్ళండి</a></p>
+</main>
+
+<script>
+(function(){
+  const q=new URLSearchParams(location.search), $=id=>document.getElementById(id);
+  const n=(q.get("n")||"").trim().split(" ")[0];
+  if(n)$("nm").textContent=", "+n;
+  if(q.get("d"))$("d").textContent=q.get("d");
+  if(q.get("t"))$("t").textContent=q.get("t");
+  if(q.get("p"))$("p").textContent=q.get("p")+" · Telugu";
+  const w=q.get("w");
+  // only allow a wa.me link
+  $("wa").href=/^https:\/\/wa\.me\//.test(w||"")?w:"#";
+  const page=location.href.replace(/thank-you\.html.*$/,"index.html");
+  $("share").href="https://wa.me/?text="+encodeURIComponent("Telugu Parents కోసం FREE 90-నిమిషాల Masterclass: పిల్లల Memory, Focus, Confidence కోసం 3 Secrets. Free Seat Book చేసుకోండి: "+page);
+  const s=q.get("s");
+  if(s){const t=new Date(s).getTime();if(t>Date.now()){$("cd").classList.add("on");(function tick(){const d=Math.max(0,t-Date.now());$("cd-d").textContent=Math.floor(d/864e5);$("cd-h").textContent=Math.floor(d%864e5/36e5);$("cd-m").textContent=Math.floor(d%36e5/6e4);setTimeout(tick,30000)})()}}
+})();
+</script>
+</body>
+</html>

@@ -419,6 +419,11 @@ $("#f-submit").addEventListener("click", e => {
   const noPledge = !$("#f-pledge").checked;
   $("#e2").hidden = bad.length === 0 && !noPledge;
   if(bad.length){ e.preventDefault(); $("#"+bad[0]).focus(); } else if(noPledge){ e.preventDefault(); $("#f-pledge").focus(); }
+  else {
+    // WhatsApp opens in a new tab; this tab moves on to the Thank You page
+    const p = new URLSearchParams({n:$("#f-name").value.trim(), d:CONFIG.date, t:CONFIG.time, p:CONFIG.platform, s:CONFIG.start||"", w:$("#f-submit").href});
+    setTimeout(() => { location.href = "thank-you.html?" + p.toString(); }, 500);
+  }
 });
 $("#reg-form").addEventListener("submit", e => e.preventDefault());
 
